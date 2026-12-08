@@ -1,0 +1,1 @@
+CC0-1.0: all generated procedural geometry, voxel data and rendered inputs are dedicated to the public domain. These are synthetic examples, not real captured photographs.

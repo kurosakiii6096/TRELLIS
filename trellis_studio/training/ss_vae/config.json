@@ -1,0 +1,74 @@
+{
+  "models": {
+    "encoder": {
+      "name": "SparseStructureEncoder",
+      "args": {
+        "in_channels": 1,
+        "latent_channels": 8,
+        "num_res_blocks": 2,
+        "num_res_blocks_middle": 2,
+        "channels": [
+          32,
+          128,
+          512
+        ],
+        "use_fp16": false
+      }
+    },
+    "decoder": {
+      "name": "SparseStructureDecoder",
+      "args": {
+        "out_channels": 1,
+        "latent_channels": 8,
+        "num_res_blocks": 2,
+        "num_res_blocks_middle": 2,
+        "channels": [
+          512,
+          128,
+          32
+        ],
+        "use_fp16": false
+      }
+    }
+  },
+  "dataset": {
+    "name": "SparseStructure",
+    "args": {
+      "resolution": 64,
+      "min_aesthetic_score": 0
+    }
+  },
+  "trainer": {
+    "name": "SparseStructureVaeTrainer",
+    "args": {
+      "max_steps": 50,
+      "batch_size_per_gpu": 1,
+      "batch_split": 1,
+      "optimizer": {
+        "name": "AdamW",
+        "args": {
+          "lr": 0.0001,
+          "weight_decay": 0.0
+        }
+      },
+      "ema_rate": [
+        0.9999
+      ],
+      "fp16_mode": null,
+      "fp16_scale_growth": 0.001,
+      "grad_clip": 1.0,
+      "i_log": 1,
+      "i_sample": 50,
+      "i_save": 50,
+      "loss_type": "dice",
+      "lambda_kl": 0.001,
+      "i_print": 5,
+      "prefetch_data": false
+    }
+  },
+  "notes": [
+    "Official model architecture/loss/trainer; float32, batch=1, workers=0 and reduced snapshots.",
+    "Aesthetic filter disabled via threshold=0; metadata 0 is an unscored sentinel, not a measured rating.",
+    "Initialize official SS encoder/decoder from pretrained safetensors; this is a short fine-tuning verification."
+  ]
+}

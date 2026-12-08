@@ -1,0 +1,1 @@
+scikit-image data.coffee: photograph courtesy of Pikolo Espresso Bar, released under CC0; https://scikit-image.org/docs/stable/api/skimage.data.html#skimage.data.coffee . Used as an RGB/background-removal integration case, not included in the 20 synthetic-object main comparison.

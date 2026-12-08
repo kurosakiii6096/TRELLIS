@@ -1,0 +1,3 @@
+Command: CUDA_VISIBLE_DEVICES=1 python -m pytest trellis_studio/tests -q
+Result: 27 passed, 3 warnings in 74.47s.
+Warnings are existing Starlette/FastAPI on_event deprecations and anyio BlockingPortal deprecation.

@@ -1,0 +1,5 @@
+{
+  "timestamp_utc": "2026-11-11T05:18:42.304396+00:00",
+  "prefix": "/home/yixin/miniconda3/envs/trellis",
+  "note": "Observed environment snapshot. Conda constraints are not fully consistent; see conda-dependency-audit.json. It is not a validated clean-install lockfile."
+}

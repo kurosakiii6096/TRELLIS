@@ -1,0 +1,210 @@
+{
+  "primary_inputs": 20,
+  "expected_primary_inputs": 20,
+  "completed_tasks": 48,
+  "status_counts": {
+    "failed": 3,
+    "interrupted": 1,
+    "complete": 48
+  },
+  "training": {
+    "official_trainer": "SparseStructureVaeTrainer",
+    "samples": 20,
+    "actual_optimizer_calls": 50,
+    "checkpoint_optimizer_step": 50,
+    "parameter_max_abs_delta": {
+      "encoder": 0.0016089826822280884,
+      "decoder": 0.002762315794825554
+    },
+    "checkpoint_reload_exact": true,
+    "elapsed_seconds": 33.376013818662614,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "first_loss": 8.85202971403487e-05,
+    "last_loss": 0.0003760311519727111,
+    "limits": "Synthetic dataset; 50 updates validate training plumbing, not convergence or full TRELLIS pretraining."
+  },
+  "browser": {
+    "real_photo_run": "3500842db704427c",
+    "upload": true,
+    "foreground_preprocessing": true,
+    "representations": [
+      "gaussian",
+      "mesh",
+      "radiance_field"
+    ],
+    "edited_exports": true,
+    "mesh_webgl": true,
+    "wireframe": true,
+    "mobile_no_overflow": true,
+    "javascript_errors": []
+  },
+  "warm_timing_runs": 15,
+  "seed_variation_runs": 5,
+  "steps_ablation_runs": 1,
+  "human_ratings": 0,
+  "synthetic_main_dataset": true,
+  "shared_generation_seconds": {
+    "n": 15,
+    "median": 5.2322002882137895,
+    "p90": 5.472537521831692,
+    "min": 4.998115151654929,
+    "max": 5.913940817117691
+  },
+  "decode_seconds": {
+    "gaussian": {
+      "n": 15,
+      "median": 0.025931399781256914,
+      "p90": 0.031783691979944705,
+      "min": 0.018789228983223438,
+      "max": 0.03496069507673383
+    },
+    "mesh": {
+      "n": 15,
+      "median": 0.11433687899261713,
+      "p90": 0.16263631209731103,
+      "min": 0.0886896550655365,
+      "max": 0.17459326470270753
+    },
+    "radiance_field": {
+      "n": 15,
+      "median": 0.024294611997902393,
+      "p90": 0.030581549927592277,
+      "min": 0.01786167174577713,
+      "max": 0.03164350939914584
+    }
+  },
+  "native_npz_mib": {
+    "gaussian": {
+      "n": 20,
+      "median": 16.785125732421875,
+      "p90": 25.01972723007202,
+      "min": 10.819097518920898,
+      "max": 30.037972450256348
+    },
+    "mesh": {
+      "n": 20,
+      "median": 10.102648258209229,
+      "p90": 16.7044939994812,
+      "min": 7.302468299865723,
+      "max": 21.318232536315918
+    },
+    "radiance_field": {
+      "n": 20,
+      "median": 17.154138565063477,
+      "p90": 25.577739238739014,
+      "min": 11.041779518127441,
+      "max": 30.64281940460205
+    }
+  },
+  "native_tensor_mib": {
+    "gaussian": {
+      "n": 20,
+      "median": 18.7432861328125,
+      "p90": 28.0070068359375,
+      "min": 12.08251953125,
+      "max": 33.49951171875
+    },
+    "mesh": {
+      "n": 20,
+      "median": 21.047504425048828,
+      "p90": 36.234587860107425,
+      "min": 15.893028259277344,
+      "max": 46.99298858642578
+    },
+    "radiance_field": {
+      "n": 20,
+      "median": 18.87927007675171,
+      "p90": 28.21019411087036,
+      "min": 12.170183181762695,
+      "max": 33.742544174194336
+    }
+  },
+  "saved_asset_mib": {
+    "gaussian": {
+      "n": 20,
+      "median": 22.760101318359375,
+      "p90": 34.008905029296876,
+      "min": 14.672027587890625,
+      "max": 40.678375244140625
+    },
+    "mesh": {
+      "n": 20,
+      "median": 2.0055618286132812,
+      "p90": 3.4517074584960943,
+      "min": 1.5145416259765625,
+      "max": 4.4768524169921875
+    },
+    "radiance_field": {
+      "n": 20,
+      "median": 17.154138565063477,
+      "p90": 25.577739238739014,
+      "min": 11.041779518127441,
+      "max": 30.64281940460205
+    }
+  },
+  "primary_attempts": {
+    "failed": 1,
+    "interrupted": 1,
+    "complete": 20
+  },
+  "warmups_and_cold_starts": 2,
+  "render_ms": {
+    "gaussian": {
+      "n": 60,
+      "median": 23.13608000986278,
+      "p90": 33.129840437322855,
+      "min": 16.680693719536066,
+      "max": 37.543781101703644
+    },
+    "mesh": {
+      "n": 60,
+      "median": 17.596491612493992,
+      "p90": 21.05861203745008,
+      "min": 11.053008958697319,
+      "max": 30.20324883982539
+    },
+    "radiance_field": {
+      "n": 60,
+      "median": 23.40257936157286,
+      "p90": 35.31999536789954,
+      "min": 17.89775211364031,
+      "max": 39.37044274061918
+    }
+  },
+  "peak_allocated_mib": {
+    "n": 20,
+    "median": 10377.509033203125,
+    "p90": 10758.40546875,
+    "min": 10105.052734375,
+    "max": 10985.2177734375
+  },
+  "verification": {
+    "texture-http-verification.json": {
+      "task": "90974f2f02744fc2",
+      "operation": "3806b91f3ce94a1e",
+      "browser_download": true,
+      "texture_sizes": [
+        [
+          1024,
+          1024
+        ]
+      ],
+      "bytes": 1790180,
+      "javascript_errors": []
+    },
+    "archive-verification.json": {
+      "completed_archives_verified": 47,
+      "embedded_task_complete": true,
+      "metrics_consistent": true,
+      "zip_crc_valid": true
+    },
+    "final-generation-verification.json": {
+      "task_id": "f117ff4da52b4e08",
+      "status": "complete",
+      "archive_task_complete": true,
+      "archive_crc_valid": true,
+      "shared_seconds": 6.170748007018119,
+      "total_seconds": 74.5030594789423
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "videos": {
+    "sample_gs.mp4": {
+      "width": 512,
+      "height": 512,
+      "frames_decoded": 300,
+      "fps": 30.0,
+      "duration_seconds": 10.0,
+      "sampled_frame_statistics": [
+        {
+          "frame": 0,
+          "mean": 15.57119115193685,
+          "std": 37.129777940739274
+        },
+        {
+          "frame": 75,
+          "mean": 14.530123392740885,
+          "std": 41.014707832888185
+        },
+        {
+          "frame": 150,
+          "mean": 8.748943328857422,
+          "std": 23.189939101480583
+        },
+        {
+          "frame": 225,
+          "mean": 3.8662630716959634,
+          "std": 13.739121600181397
+        }
+      ]
+    },
+    "sample_rf.mp4": {
+      "width": 512,
+      "height": 512,
+      "frames_decoded": 300,
+      "fps": 30.0,
+      "duration_seconds": 10.0,
+      "sampled_frame_statistics": [
+        {
+          "frame": 0,
+          "mean": 15.490543365478516,
+          "std": 36.1460970031504
+        },
+        {
+          "frame": 75,
+          "mean": 14.416741689046225,
+          "std": 40.531925922179504
+        },
+        {
+          "frame": 150,
+          "mean": 9.599782307942709,
+          "std": 24.181465858586005
+        },
+        {
+          "frame": 225,
+          "mean": 4.260485331217448,
+          "std": 14.65397597284755
+        }
+      ]
+    },
+    "sample_mesh.mp4": {
+      "width": 512,
+      "height": 512,
+      "frames_decoded": 300,
+      "fps": 30.0,
+      "duration_seconds": 10.0,
+      "sampled_frame_statistics": [
+        {
+          "frame": 0,
+          "mean": 134.75088373819986,
+          "std": 31.249940183166256
+        },
+        {
+          "frame": 75,
+          "mean": 131.7883669535319,
+          "std": 25.644650149218787
+        },
+        {
+          "frame": 150,
+          "mean": 121.45748392740886,
+          "std": 32.08140529964527
+        },
+        {
+          "frame": 225,
+          "mean": 121.83298365275066,
+          "std": 23.108857877844464
+        }
+      ]
+    }
+  },
+  "mesh": {
+    "geometry_0": {
+      "vertices": 29031,
+      "faces": 28833,
+      "bounds": [
+        [
+          -0.4413779079914093,
+          -0.5002542734146118,
+          -0.21522848308086395
+        ],
+        [
+          0.4331129491329193,
+          0.4958173334598541,
+          0.21033962070941925
+        ]
+      ],
+      "visual_kind": "texture",
+      "texture_size": [
+        1024,
+        1024
+      ]
+    }
+  },
+  "gaussian": {
+    "count": 478240,
+    "properties": [
+      "x",
+      "y",
+      "z",
+      "nx",
+      "ny",
+      "nz",
+      "f_dc_0",
+      "f_dc_1",
+      "f_dc_2",
+      "opacity",
+      "scale_0",
+      "scale_1",
+      "scale_2",
+      "rot_0",
+      "rot_1",
+      "rot_2",
+      "rot_3"
+    ],
+    "nonfinite_raw_properties": {
+      "opacity": {
+        "nan": 0,
+        "positive_infinity": 9,
+        "negative_infinity": 0
+      }
+    },
+    "activated_opacity_finite": true,
+    "xyz_bounds": [
+      [
+        -0.4394511580467224,
+        -0.4938093423843384,
+        -0.20523059368133545
+      ],
+      [
+        0.42939293384552,
+        0.4996525049209595,
+        0.20747357606887817
+      ]
+    ],
+    "note": "Original PLY preserved. Saturated opacity can produce infinite logits in official save_ply."
+  },
+  "files": {
+    "sample_gs.mp4": {
+      "bytes": 666671,
+      "sha256": "72b6d6984b09bf1f4fe429f7174dd9f766b2bf0405d0f88e50a6eca6a05ff28b"
+    },
+    "sample_rf.mp4": {
+      "bytes": 543182,
+      "sha256": "6d8bfdae4903757fb2bd5113a702a7ed909dc955c5382aeb67a9e6c0b0279752"
+    },
+    "sample_mesh.mp4": {
+      "bytes": 856749,
+      "sha256": "13ea04eaf96da6e2ae148b377a2cb779f7dad797150c3761a0bd39efac19751e"
+    },
+    "sample.glb": {
+      "bytes": 2510868,
+      "sha256": "4b5bf666f7d3d66f04351092b79cc57820adfa2217a329964625d8c6b0a6994d"
+    },
+    "sample.ply": {
+      "bytes": 32520736,
+      "sha256": "c81a54960c8f8ec55c5206a42ea0840e585884cd49fad0edc92e7b98619e44d2"
+    }
+  }
+}

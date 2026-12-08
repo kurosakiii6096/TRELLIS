@@ -1,0 +1,16 @@
+{
+  "official_trainer": "SparseStructureVaeTrainer",
+  "samples": 20,
+  "actual_optimizer_calls": 50,
+  "checkpoint_optimizer_step": 50,
+  "parameter_max_abs_delta": {
+    "encoder": 0.0016089826822280884,
+    "decoder": 0.002762315794825554
+  },
+  "checkpoint_reload_exact": true,
+  "elapsed_seconds": 33.376013818662614,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "first_loss": 8.85202971403487e-05,
+  "last_loss": 0.0003760311519727111,
+  "limits": "Synthetic dataset; 50 updates validate training plumbing, not convergence or full TRELLIS pretraining."
+}

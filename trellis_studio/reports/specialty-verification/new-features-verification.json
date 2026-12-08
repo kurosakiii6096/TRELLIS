@@ -1,0 +1,115 @@
+{
+  "implemented_features": {
+    "mesh_surface_brush": {
+      "history_task": "9ac17c06ab694465",
+      "roles_reloaded": [
+        "正面",
+        "左侧"
+      ],
+      "view_files_reloaded": [
+        "01_正面.png",
+        "02_左侧.png"
+      ],
+      "selected_brush_points": 17,
+      "affected_vertices": 8897,
+      "javascript_errors": 0,
+      "native_to_gltf_basis": "(x,y,z) -> (x,z,-y), browser transform Rx(-90 degrees)"
+    },
+    "uv_pbr": {
+      "archive_bytes": 1235028,
+      "zip_crc_valid": true,
+      "files": [
+        "model.glb",
+        "base_color.png",
+        "normal.png",
+        "metallic_roughness.png",
+        "material.json",
+        "README.txt"
+      ],
+      "texture_sizes": {
+        "base_color.png": [
+          512,
+          512
+        ],
+        "normal.png": [
+          512,
+          512
+        ],
+        "metallic_roughness.png": [
+          512,
+          512
+        ]
+      },
+      "manifest": {
+        "model": "model.glb",
+        "workflow": "glTF 2.0 metallic-roughness",
+        "textures": {
+          "base_color": "base_color.png",
+          "normal": "normal.png",
+          "metallic_roughness": "metallic_roughness.png"
+        },
+        "roughness": 0.62,
+        "metallic": 0.08,
+        "original_faces": 360544,
+        "pbr_faces": 50000,
+        "uv_vertices": 29870,
+        "uv_faces": 50000,
+        "texture_size": 512
+      },
+      "glb_geometry_count": 1,
+      "glb_faces": 50000,
+      "glb_vertices": 29870,
+      "uv_count": 29870,
+      "material_class": "PBRMaterial"
+    },
+    "multi_view": {
+      "multi_task": "9ac17c06ab694465",
+      "single_task": "566949971b6a43a1",
+      "same_front_input": true,
+      "parameters": {
+        "seed": 31,
+        "steps": 8,
+        "cfg": 5.0,
+        "remove_background": false,
+        "multi_view_mode": "multidiffusion"
+      },
+      "multi_view_roles": [
+        "正面",
+        "左侧"
+      ],
+      "single_mesh": {
+        "native_tensor_bytes": 14859120,
+        "compressed_npz_bytes": 6996121,
+        "vertices": 176896,
+        "faces": 353786
+      },
+      "multi_mesh": {
+        "native_tensor_bytes": 15142992,
+        "compressed_npz_bytes": 7114432,
+        "vertices": 180276,
+        "faces": 360544
+      },
+      "single_peak_gpu_mib": 10016.11572265625,
+      "multi_peak_gpu_mib": 10046.46923828125,
+      "preview_similarity": {
+        "gaussian": {
+          "ssim": 0.9422532197983271,
+          "mean_absolute_pixel_difference_255": 0.5619122385978699
+        },
+        "mesh": {
+          "ssim": 0.8809211402085652,
+          "mean_absolute_pixel_difference_255": 6.555838108062744
+        },
+        "radiance_field": {
+          "ssim": 0.9414818069327994,
+          "mean_absolute_pixel_difference_255": 0.5592583417892456
+        }
+      }
+    }
+  },
+  "automated_tests": {
+    "pytest_passed": 32,
+    "pytest_failed": 0
+  },
+  "tested_at": "2026-12-04"
+}

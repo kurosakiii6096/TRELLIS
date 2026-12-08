@@ -1,0 +1,80 @@
+[
+  {
+    "kind": "dependency",
+    "package": "binutils_impl_linux-64",
+    "requires": "ld_impl_linux-64 2.40 hf3520f5_7",
+    "installed": "defaults/linux-64::ld_impl_linux-64==2.44=h9e0c5a2_3"
+  },
+  {
+    "kind": "dependency",
+    "package": "mkl-service",
+    "requires": "mkl >=2025.0.0,<2026.0a0",
+    "installed": "<unknown>/linux-64::mkl==2022.1.0=hc2b9512_224"
+  },
+  {
+    "kind": "dependency",
+    "package": "intel-openmp",
+    "requires": "zlib >=1.2.12,<1.3.0a0",
+    "installed": "defaults/linux-64::zlib==1.3.2=h47b2149_0"
+  },
+  {
+    "kind": "dependency",
+    "package": "sysroot_linux-64",
+    "requires": "kernel-headers_linux-64 6.12.0 he073ed8_6",
+    "installed": null
+  },
+  {
+    "kind": "dependency",
+    "package": "numpy-base",
+    "requires": "mkl >=2025.0.0,<2026.0a0",
+    "installed": "<unknown>/linux-64::mkl==2022.1.0=hc2b9512_224"
+  },
+  {
+    "kind": "dependency",
+    "package": "cuda-libraries-dev",
+    "requires": "cuda-nvrtc-dev >=11.8.89",
+    "installed": null
+  },
+  {
+    "kind": "dependency",
+    "package": "cuda-libraries-dev",
+    "requires": "cuda-profiler-api >=11.8.86",
+    "installed": null
+  },
+  {
+    "kind": "dependency",
+    "package": "cuda-libraries-dev",
+    "requires": "libcufile-dev >=1.4.0.31",
+    "installed": null
+  },
+  {
+    "kind": "dependency",
+    "package": "cuda-libraries-dev",
+    "requires": "libnpp-dev >=11.8.0.86",
+    "installed": null
+  },
+  {
+    "kind": "dependency",
+    "package": "mkl_fft",
+    "requires": "mkl >=2025.0.0,<2026.0a0",
+    "installed": "<unknown>/linux-64::mkl==2022.1.0=hc2b9512_224"
+  },
+  {
+    "kind": "dependency",
+    "package": "numpy",
+    "requires": "mkl >=2025.0.0,<2026.0a0",
+    "installed": "<unknown>/linux-64::mkl==2022.1.0=hc2b9512_224"
+  },
+  {
+    "kind": "constraint",
+    "package": "ld_impl_linux-64",
+    "requires": "binutils_impl_linux-64 2.44",
+    "installed": "<unknown>/linux-64::binutils_impl_linux-64==2.40=ha1999f0_7"
+  },
+  {
+    "kind": "dependency",
+    "package": "mkl_random",
+    "requires": "mkl >=2025.0.0,<2026.0a0",
+    "installed": "<unknown>/linux-64::mkl==2022.1.0=hc2b9512_224"
+  }
+]

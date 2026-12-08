@@ -1,0 +1,3402 @@
+[
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "main",
+    "channel": "pkgs/main",
+    "dist_name": "_libgcc_mutex-0.1-main",
+    "name": "_libgcc_mutex",
+    "platform": "linux-64",
+    "version": "0.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 52,
+    "build_string": "52_gnu",
+    "channel": "pkgs/main",
+    "dist_name": "_openmp_mutex-5.1-52_gnu",
+    "name": "_openmp_mutex",
+    "platform": "linux-64",
+    "version": "5.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "alsa-lib-1.2.15.3-h47b2149_0",
+    "name": "alsa-lib",
+    "platform": "linux-64",
+    "version": "1.2.15.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "annotated-doc-0.0.5-pypi_0",
+    "name": "annotated-doc",
+    "platform": "pypi",
+    "version": "0.0.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "annotated-types-0.8.0-pypi_0",
+    "name": "annotated-types",
+    "platform": "pypi",
+    "version": "0.8.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "anyio-4.16.0-pypi_0",
+    "name": "anyio",
+    "platform": "pypi",
+    "version": "4.16.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h145e769_0",
+    "channel": "pkgs/main",
+    "dist_name": "aom-3.14.0-h145e769_0",
+    "name": "aom",
+    "platform": "linux-64",
+    "version": "3.14.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "asttokens-3.0.2-pypi_0",
+    "name": "asttokens",
+    "platform": "pypi",
+    "version": "3.0.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "attr-2.5.2-h47b2149_0",
+    "name": "attr",
+    "platform": "linux-64",
+    "version": "2.5.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "attrs-26.1.0-pypi_0",
+    "name": "attrs",
+    "platform": "pypi",
+    "version": "26.1.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 7,
+    "build_string": "ha1999f0_7",
+    "channel": "<unknown>",
+    "dist_name": "binutils_impl_linux-64-2.40-ha1999f0_7",
+    "name": "binutils_impl_linux-64",
+    "platform": "linux-64",
+    "version": "2.40"
+  },
+  {
+    "base_url": null,
+    "build_number": 4,
+    "build_string": "hb3c18ed_4",
+    "channel": "<unknown>",
+    "dist_name": "binutils_linux-64-2.40-hb3c18ed_4",
+    "name": "binutils_linux-64",
+    "platform": "linux-64",
+    "version": "2.40"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "mkl",
+    "channel": "pkgs/main",
+    "dist_name": "blas-1.0-mkl",
+    "name": "blas",
+    "platform": "linux-64",
+    "version": "1.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "blinker-1.9.0-pypi_0",
+    "name": "blinker",
+    "platform": "pypi",
+    "version": "1.9.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h7354ed3_0",
+    "channel": "pkgs/main",
+    "dist_name": "brotlicffi-1.2.1.0-py310h7354ed3_0",
+    "name": "brotlicffi",
+    "platform": "linux-64",
+    "version": "1.2.1.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 6,
+    "build_string": "h5eee18b_6",
+    "channel": "pkgs/main",
+    "dist_name": "bzip2-1.0.8-h5eee18b_6",
+    "name": "bzip2",
+    "platform": "linux-64",
+    "version": "1.0.8"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h59cdc77_1",
+    "channel": "pkgs/main",
+    "dist_name": "ca-certificates-2026.10.20-h59cdc77_1",
+    "name": "ca-certificates",
+    "platform": "noarch",
+    "version": "2026.10.20"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "ha82d1dd_0",
+    "channel": "pkgs/main",
+    "dist_name": "cairo-1.18.6-ha82d1dd_0",
+    "name": "cairo",
+    "platform": "linux-64",
+    "version": "1.18.6"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ccimport-0.4.4-pypi_0",
+    "name": "ccimport",
+    "platform": "pypi",
+    "version": "0.4.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "pyhd3eb1b0_1",
+    "channel": "pkgs/main",
+    "dist_name": "certifi-2026.10.23-pyhd3eb1b0_1",
+    "name": "certifi",
+    "platform": "noarch",
+    "version": "2026.10.23"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h3b52fac_0",
+    "channel": "pkgs/main",
+    "dist_name": "cffi-2.1.1-py310h3b52fac_0",
+    "name": "cffi",
+    "platform": "linux-64",
+    "version": "2.1.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "charset-normalizer-3.4.7-py310h06a4308_0",
+    "name": "charset-normalizer",
+    "platform": "linux-64",
+    "version": "3.4.7"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "click-8.5.0-pypi_0",
+    "name": "click",
+    "platform": "pypi",
+    "version": "8.5.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "coloredlogs-15.0.1-pypi_0",
+    "name": "coloredlogs",
+    "platform": "pypi",
+    "version": "15.0.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "comm-0.2.3-pypi_0",
+    "name": "comm",
+    "platform": "pypi",
+    "version": "0.2.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "configargparse-1.9.0-pypi_0",
+    "name": "configargparse",
+    "platform": "pypi",
+    "version": "1.9.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "contourpy-1.3.2-pypi_0",
+    "name": "contourpy",
+    "platform": "pypi",
+    "version": "1.3.2"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "cuda-cccl-11.8.89-0",
+    "name": "cuda-cccl",
+    "platform": "linux-64",
+    "version": "11.8.89"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "cuda-cudart-11.8.89-0",
+    "name": "cuda-cudart",
+    "platform": "linux-64",
+    "version": "11.8.89"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "cuda-cudart-dev-11.8.89-0",
+    "name": "cuda-cudart-dev",
+    "platform": "linux-64",
+    "version": "11.8.89"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "cuda-cupti-11.8.87-0",
+    "name": "cuda-cupti",
+    "platform": "linux-64",
+    "version": "11.8.87"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "cuda-driver-dev-11.8.89-0",
+    "name": "cuda-driver-dev",
+    "platform": "linux-64",
+    "version": "11.8.89"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "cuda-libraries-11.8.0-0",
+    "name": "cuda-libraries",
+    "platform": "linux-64",
+    "version": "11.8.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "cuda-libraries-dev-11.8.0-0",
+    "name": "cuda-libraries-dev",
+    "platform": "linux-64",
+    "version": "11.8.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "cuda-nvcc-11.8.89-0",
+    "name": "cuda-nvcc",
+    "platform": "linux-64",
+    "version": "11.8.89"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "cuda-nvrtc-11.8.89-0",
+    "name": "cuda-nvrtc",
+    "platform": "linux-64",
+    "version": "11.8.89"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "cuda-nvtx-11.8.86-0",
+    "name": "cuda-nvtx",
+    "platform": "linux-64",
+    "version": "11.8.86"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "cuda-runtime-11.8.0-0",
+    "name": "cuda-runtime",
+    "platform": "linux-64",
+    "version": "11.8.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 4,
+    "build_string": "hcbadf70_4",
+    "channel": "nvidia",
+    "dist_name": "cuda-version-13.3-hcbadf70_4",
+    "name": "cuda-version",
+    "platform": "noarch",
+    "version": "13.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "cumm-cu118-0.7.11-pypi_0",
+    "name": "cumm-cu118",
+    "platform": "pypi",
+    "version": "0.7.11"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "cycler-0.12.1-pypi_0",
+    "name": "cycler",
+    "platform": "pypi",
+    "version": "0.12.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "cyclopts-4.25.3-pypi_0",
+    "name": "cyclopts",
+    "platform": "pypi",
+    "version": "4.25.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "dash-4.5.0-pypi_0",
+    "name": "dash",
+    "platform": "pypi",
+    "version": "4.5.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "dataclasses-json-0.6.7-pypi_0",
+    "name": "dataclasses-json",
+    "platform": "pypi",
+    "version": "0.6.7"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h12c9f22_1",
+    "channel": "pkgs/main",
+    "dist_name": "dav1d-1.5.3-h12c9f22_1",
+    "name": "dav1d",
+    "platform": "linux-64",
+    "version": "1.5.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h5bd4931_0",
+    "channel": "pkgs/main",
+    "dist_name": "dbus-1.16.2-h5bd4931_0",
+    "name": "dbus",
+    "platform": "linux-64",
+    "version": "1.16.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "decorator-5.3.1-pypi_0",
+    "name": "decorator",
+    "platform": "pypi",
+    "version": "5.3.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "deprecated-1.3.1-pypi_0",
+    "name": "deprecated",
+    "platform": "pypi",
+    "version": "1.3.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "diff-gaussian-rasterization-0.0.0-pypi_0",
+    "name": "diff-gaussian-rasterization",
+    "platform": "pypi",
+    "version": "0.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "diffoctreerast-0.0.0-pypi_0",
+    "name": "diffoctreerast",
+    "platform": "pypi",
+    "version": "0.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "docstring-parser-0.18.0-pypi_0",
+    "name": "docstring-parser",
+    "platform": "pypi",
+    "version": "0.18.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "easydict-1.13-pypi_0",
+    "name": "easydict",
+    "platform": "pypi",
+    "version": "1.13"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "entrypoints-0.4.2-pypi_0",
+    "name": "entrypoints",
+    "platform": "pypi",
+    "version": "0.4.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "exceptiongroup-1.3.1-pypi_0",
+    "name": "exceptiongroup",
+    "platform": "pypi",
+    "version": "1.3.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "executing-2.3.0-pypi_0",
+    "name": "executing",
+    "platform": "pypi",
+    "version": "2.3.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h7354ed3_0",
+    "channel": "pkgs/main",
+    "dist_name": "expat-2.10.0-h7354ed3_0",
+    "name": "expat",
+    "platform": "linux-64",
+    "version": "2.10.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "fastjsonschema-2.22.3-pypi_0",
+    "name": "fastjsonschema",
+    "platform": "pypi",
+    "version": "2.22.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h76dcffe_2",
+    "channel": "pkgs/main",
+    "dist_name": "ffmpeg-8.1.2-h76dcffe_2",
+    "name": "ffmpeg",
+    "platform": "linux-64",
+    "version": "8.1.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hba8e2a3_0",
+    "channel": "pkgs/main",
+    "dist_name": "fftw-3.3.11-hba8e2a3_0",
+    "name": "fftw",
+    "platform": "linux-64",
+    "version": "3.3.11"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "filelock-4.0.12-py310h06a4308_0",
+    "name": "filelock",
+    "platform": "linux-64",
+    "version": "4.0.12"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "fire-0.7.1-pypi_0",
+    "name": "fire",
+    "platform": "pypi",
+    "version": "0.7.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "flask-3.1.3-pypi_0",
+    "name": "flask",
+    "platform": "pypi",
+    "version": "3.1.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "flatbuffers-25.12.19-pypi_0",
+    "name": "flatbuffers",
+    "platform": "pypi",
+    "version": "25.12.19"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h9ad01e1_1",
+    "channel": "pkgs/main",
+    "dist_name": "fontconfig-2.18.2-h9ad01e1_1",
+    "name": "fontconfig",
+    "platform": "linux-64",
+    "version": "2.18.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "fonttools-4.65.0-pypi_0",
+    "name": "fonttools",
+    "platform": "pypi",
+    "version": "4.65.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h93b6a7b_0",
+    "channel": "pkgs/main",
+    "dist_name": "freetype-2.14.3-h93b6a7b_0",
+    "name": "freetype",
+    "platform": "linux-64",
+    "version": "2.14.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h10f3c28_1",
+    "channel": "pkgs/main",
+    "dist_name": "fribidi-1.0.16-h10f3c28_1",
+    "name": "fribidi",
+    "platform": "linux-64",
+    "version": "1.0.16"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "fsspec-2026.9.0-pypi_0",
+    "name": "fsspec",
+    "platform": "pypi",
+    "version": "2026.9.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 13,
+    "build_string": "h00c12a0_13",
+    "channel": "<unknown>",
+    "dist_name": "gcc_impl_linux-64-11.4.0-h00c12a0_13",
+    "name": "gcc_impl_linux-64",
+    "platform": "linux-64",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 4,
+    "build_string": "ha077dfb_4",
+    "channel": "<unknown>",
+    "dist_name": "gcc_linux-64-11.4.0-ha077dfb_4",
+    "name": "gcc_linux-64",
+    "platform": "linux-64",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h62f32bd_0",
+    "channel": "pkgs/main",
+    "dist_name": "gdk-pixbuf-2.44.8-h62f32bd_0",
+    "name": "gdk-pixbuf",
+    "platform": "linux-64",
+    "version": "2.44.8"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h92eb808_0",
+    "channel": "pkgs/main",
+    "dist_name": "gettext-0.25.1-h92eb808_0",
+    "name": "gettext",
+    "platform": "linux-64",
+    "version": "0.25.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h6a67909_0",
+    "channel": "pkgs/main",
+    "dist_name": "gettext-tools-0.25.1-h6a67909_0",
+    "name": "gettext-tools",
+    "platform": "linux-64",
+    "version": "0.25.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h621bd71_1",
+    "channel": "pkgs/main",
+    "dist_name": "giflib-6.1.3-h621bd71_1",
+    "name": "giflib",
+    "platform": "linux-64",
+    "version": "6.1.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "glcontext-3.1.0-pypi_0",
+    "name": "glcontext",
+    "platform": "pypi",
+    "version": "3.1.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h24f8bec_1",
+    "channel": "pkgs/main",
+    "dist_name": "glslang-15.3.0-h24f8bec_1",
+    "name": "glslang",
+    "platform": "linux-64",
+    "version": "15.3.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "haace2f4_1",
+    "channel": "pkgs/main",
+    "dist_name": "gmp-6.3.0-haace2f4_1",
+    "name": "gmp",
+    "platform": "linux-64",
+    "version": "6.3.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h1cd8627_0",
+    "channel": "pkgs/main",
+    "dist_name": "gmpy2-2.3.1-py310h1cd8627_0",
+    "name": "gmpy2",
+    "platform": "linux-64",
+    "version": "2.3.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h9ba177b_0",
+    "channel": "pkgs/main",
+    "dist_name": "graphite2-1.3.15-h9ba177b_0",
+    "name": "graphite2",
+    "platform": "linux-64",
+    "version": "1.3.15"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h6664e14_0",
+    "channel": "pkgs/main",
+    "dist_name": "gstreamer-orc-0.4.44-h6664e14_0",
+    "name": "gstreamer-orc",
+    "platform": "linux-64",
+    "version": "0.4.44"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hf01770c_0",
+    "channel": "pkgs/main",
+    "dist_name": "gtest-1.18.0-hf01770c_0",
+    "name": "gtest",
+    "platform": "linux-64",
+    "version": "1.18.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 13,
+    "build_string": "h634f3ee_13",
+    "channel": "<unknown>",
+    "dist_name": "gxx_impl_linux-64-11.4.0-h634f3ee_13",
+    "name": "gxx_impl_linux-64",
+    "platform": "linux-64",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 4,
+    "build_string": "h35bfe5d_4",
+    "channel": "<unknown>",
+    "dist_name": "gxx_linux-64-11.4.0-h35bfe5d_4",
+    "name": "gxx_linux-64",
+    "platform": "linux-64",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "h11-0.16.0-pypi_0",
+    "name": "h11",
+    "platform": "pypi",
+    "version": "0.16.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h572a7f1_2",
+    "channel": "pkgs/main",
+    "dist_name": "harfbuzz-12.3.0-h572a7f1_2",
+    "name": "harfbuzz",
+    "platform": "linux-64",
+    "version": "12.3.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "hf-xet-1.8.0-pypi_0",
+    "name": "hf-xet",
+    "platform": "pypi",
+    "version": "1.8.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "httpcore2-2.14.0-pypi_0",
+    "name": "httpcore2",
+    "platform": "pypi",
+    "version": "2.14.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "httpx2-2.14.0-pypi_0",
+    "name": "httpx2",
+    "platform": "pypi",
+    "version": "2.14.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "huggingface-hub-0.26.2-pypi_0",
+    "name": "huggingface-hub",
+    "platform": "pypi",
+    "version": "0.26.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "humanfriendly-10.0-pypi_0",
+    "name": "humanfriendly",
+    "platform": "pypi",
+    "version": "10.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h53478e7_1",
+    "channel": "pkgs/main",
+    "dist_name": "icu-78.3-h53478e7_1",
+    "name": "icu",
+    "platform": "linux-64",
+    "version": "78.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "idna-3.20-py310h06a4308_0",
+    "name": "idna",
+    "platform": "linux-64",
+    "version": "3.20"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "igraph-1.0.0-pypi_0",
+    "name": "igraph",
+    "platform": "pypi",
+    "version": "1.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "imageio-2.38.0-pypi_0",
+    "name": "imageio",
+    "platform": "pypi",
+    "version": "2.38.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "imageio-ffmpeg-0.8.1-pypi_0",
+    "name": "imageio-ffmpeg",
+    "platform": "pypi",
+    "version": "0.8.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "importlib-metadata-9.0.1-pypi_0",
+    "name": "importlib-metadata",
+    "platform": "pypi",
+    "version": "9.0.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h24d9097_0",
+    "channel": "pkgs/main",
+    "dist_name": "intel-gmmlib-22.9.0-h24d9097_0",
+    "name": "intel-gmmlib",
+    "platform": "linux-64",
+    "version": "22.9.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h7354ed3_0",
+    "channel": "pkgs/main",
+    "dist_name": "intel-media-driver-26.1.0-h7354ed3_0",
+    "name": "intel-media-driver",
+    "platform": "linux-64",
+    "version": "26.1.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 3769,
+    "build_string": "h9e868ea_3769",
+    "channel": "<unknown>",
+    "dist_name": "intel-openmp-2022.1.0-h9e868ea_3769",
+    "name": "intel-openmp",
+    "platform": "linux-64",
+    "version": "2022.1.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ipycanvas-0.14.3-pypi_0",
+    "name": "ipycanvas",
+    "platform": "pypi",
+    "version": "0.14.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ipyevents-2.0.4-pypi_0",
+    "name": "ipyevents",
+    "platform": "pypi",
+    "version": "2.0.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ipython-8.39.0-pypi_0",
+    "name": "ipython",
+    "platform": "pypi",
+    "version": "8.39.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ipywidgets-8.1.9-pypi_0",
+    "name": "ipywidgets",
+    "platform": "pypi",
+    "version": "8.1.9"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "itsdangerous-2.2.0-pypi_0",
+    "name": "itsdangerous",
+    "platform": "pypi",
+    "version": "2.2.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h8fd242f_0",
+    "channel": "pkgs/main",
+    "dist_name": "jack-1.9.22-h8fd242f_0",
+    "name": "jack",
+    "platform": "linux-64",
+    "version": "1.9.22"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "janus-2.0.0-pypi_0",
+    "name": "janus",
+    "platform": "pypi",
+    "version": "2.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "jedi-0.20.1-pypi_0",
+    "name": "jedi",
+    "platform": "pypi",
+    "version": "0.20.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "py310h06a4308_1",
+    "channel": "pkgs/main",
+    "dist_name": "jinja2-3.1.6-py310h06a4308_1",
+    "name": "jinja2",
+    "platform": "linux-64",
+    "version": "3.1.6"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "jsonschema-4.26.0-pypi_0",
+    "name": "jsonschema",
+    "platform": "pypi",
+    "version": "4.26.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "jsonschema-specifications-2025.9.1-pypi_0",
+    "name": "jsonschema-specifications",
+    "platform": "pypi",
+    "version": "2025.9.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "jupyter-client-7.4.9-pypi_0",
+    "name": "jupyter-client",
+    "platform": "pypi",
+    "version": "7.4.9"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "jupyter-core-5.9.1-pypi_0",
+    "name": "jupyter-core",
+    "platform": "pypi",
+    "version": "5.9.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "jupyterlab-widgets-3.0.17-pypi_0",
+    "name": "jupyterlab-widgets",
+    "platform": "pypi",
+    "version": "3.0.17"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "kaolin-0.18.0-pypi_0",
+    "name": "kaolin",
+    "platform": "pypi",
+    "version": "0.18.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "kiwisolver-1.5.1-pypi_0",
+    "name": "kiwisolver",
+    "platform": "pypi",
+    "version": "1.5.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "hbd0596d_2",
+    "channel": "pkgs/main",
+    "dist_name": "lame-3.100-hbd0596d_2",
+    "name": "lame",
+    "platform": "linux-64",
+    "version": "3.100"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "lark-1.3.1-pypi_0",
+    "name": "lark",
+    "platform": "pypi",
+    "version": "1.3.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "lazy-loader-0.6-pypi_0",
+    "name": "lazy-loader",
+    "platform": "pypi",
+    "version": "0.6"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h425df66_1",
+    "channel": "pkgs/main",
+    "dist_name": "lcms2-2.19.1-h425df66_1",
+    "name": "lcms2",
+    "platform": "linux-64",
+    "version": "2.19.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "h9e0c5a2_3",
+    "channel": "pkgs/main",
+    "dist_name": "ld_impl_linux-64-2.44-h9e0c5a2_3",
+    "name": "ld_impl_linux-64",
+    "platform": "linux-64",
+    "version": "2.44"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "he9e53ea_1",
+    "channel": "pkgs/main",
+    "dist_name": "leptonica-1.87.0-he9e53ea_1",
+    "name": "leptonica",
+    "platform": "linux-64",
+    "version": "1.87.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h912f75b_2",
+    "channel": "pkgs/main",
+    "dist_name": "lerc-4.1.0-h912f75b_2",
+    "name": "lerc",
+    "platform": "linux-64",
+    "version": "4.1.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h54a5bc8_1",
+    "channel": "pkgs/main",
+    "dist_name": "libarchive-3.8.8-h54a5bc8_1",
+    "name": "libarchive",
+    "platform": "linux-64",
+    "version": "3.8.8"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hf2ab22a_0",
+    "channel": "pkgs/main",
+    "dist_name": "libasprintf-0.25.1-hf2ab22a_0",
+    "name": "libasprintf",
+    "platform": "linux-64",
+    "version": "0.25.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hf2ab22a_0",
+    "channel": "pkgs/main",
+    "dist_name": "libasprintf-devel-0.25.1-hf2ab22a_0",
+    "name": "libasprintf-devel",
+    "platform": "linux-64",
+    "version": "0.25.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h682e061_0",
+    "channel": "pkgs/main",
+    "dist_name": "libass-0.17.5-h682e061_0",
+    "name": "libass",
+    "platform": "linux-64",
+    "version": "0.17.5"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h571aff8_0",
+    "channel": "pkgs/main",
+    "dist_name": "libavif-1.4.2-h571aff8_0",
+    "name": "libavif",
+    "platform": "linux-64",
+    "version": "1.4.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h2f14ded_0",
+    "channel": "pkgs/main",
+    "dist_name": "libcap-2.78-h2f14ded_0",
+    "name": "libcap",
+    "platform": "linux-64",
+    "version": "2.78"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "libcublas-11.11.3.6-0",
+    "name": "libcublas",
+    "platform": "linux-64",
+    "version": "11.11.3.6"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "libcublas-dev-11.11.3.6-0",
+    "name": "libcublas-dev",
+    "platform": "linux-64",
+    "version": "11.11.3.6"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "libcufft-10.9.0.58-0",
+    "name": "libcufft",
+    "platform": "linux-64",
+    "version": "10.9.0.58"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "libcufft-dev-10.9.0.58-0",
+    "name": "libcufft-dev",
+    "platform": "linux-64",
+    "version": "10.9.0.58"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "hfa86176_0",
+    "channel": "nvidia",
+    "dist_name": "libcufile-1.18.1.6-hfa86176_0",
+    "name": "libcufile",
+    "platform": "linux-64",
+    "version": "1.18.1.6"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "h7a5d6f9_0",
+    "channel": "nvidia",
+    "dist_name": "libcurand-10.4.3.29-h7a5d6f9_0",
+    "name": "libcurand",
+    "platform": "linux-64",
+    "version": "10.4.3.29"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "h7a5d6f9_0",
+    "channel": "<unknown>",
+    "dist_name": "libcurand-dev-10.4.3.29-h7a5d6f9_0",
+    "name": "libcurand-dev",
+    "platform": "linux-64",
+    "version": "10.4.3.29"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "libcusolver-11.4.1.48-0",
+    "name": "libcusolver",
+    "platform": "linux-64",
+    "version": "11.4.1.48"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "libcusolver-dev-11.4.1.48-0",
+    "name": "libcusolver-dev",
+    "platform": "linux-64",
+    "version": "11.4.1.48"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "libcusparse-11.7.5.86-0",
+    "name": "libcusparse",
+    "platform": "linux-64",
+    "version": "11.7.5.86"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "libcusparse-dev-11.7.5.86-0",
+    "name": "libcusparse-dev",
+    "platform": "linux-64",
+    "version": "11.7.5.86"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hbf53a0a_0",
+    "channel": "pkgs/main",
+    "dist_name": "libdeflate-1.26-hbf53a0a_0",
+    "name": "libdeflate",
+    "platform": "linux-64",
+    "version": "1.26"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h22c3c2f_1",
+    "channel": "pkgs/main",
+    "dist_name": "libdrm-2.4.134-h22c3c2f_1",
+    "name": "libdrm",
+    "platform": "linux-64",
+    "version": "2.4.134"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "h4cac700_3",
+    "channel": "pkgs/main",
+    "dist_name": "libegl-1.7.0-h4cac700_3",
+    "name": "libegl",
+    "platform": "linux-64",
+    "version": "1.7.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h7354ed3_0",
+    "channel": "pkgs/main",
+    "dist_name": "libexpat-2.10.0-h7354ed3_0",
+    "name": "libexpat",
+    "platform": "linux-64",
+    "version": "2.10.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "h06d3fd0_3",
+    "channel": "pkgs/main",
+    "dist_name": "libffi-3.4.8-h06d3fd0_3",
+    "name": "libffi",
+    "platform": "linux-64",
+    "version": "3.4.8"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "hb705b29_1",
+    "channel": "pkgs/main",
+    "dist_name": "libflac-1.5.0-hb705b29_1",
+    "name": "libflac",
+    "platform": "linux-64",
+    "version": "1.5.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 8,
+    "build_string": "h69a1729_8",
+    "channel": "<unknown>",
+    "dist_name": "libgcc-15.2.0-h69a1729_8",
+    "name": "libgcc",
+    "platform": "linux-64",
+    "version": "15.2.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 113,
+    "build_string": "h8f596e0_113",
+    "channel": "<unknown>",
+    "dist_name": "libgcc-devel_linux-64-11.4.0-h8f596e0_113",
+    "name": "libgcc-devel_linux-64",
+    "platform": "noarch",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 8,
+    "build_string": "h166f726_8",
+    "channel": "<unknown>",
+    "dist_name": "libgcc-ng-15.2.0-h166f726_8",
+    "name": "libgcc-ng",
+    "platform": "linux-64",
+    "version": "15.2.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hf2ab22a_0",
+    "channel": "pkgs/main",
+    "dist_name": "libgettextpo-0.25.1-hf2ab22a_0",
+    "name": "libgettextpo",
+    "platform": "linux-64",
+    "version": "0.25.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hf2ab22a_0",
+    "channel": "pkgs/main",
+    "dist_name": "libgettextpo-devel-0.25.1-hf2ab22a_0",
+    "name": "libgettextpo-devel",
+    "platform": "linux-64",
+    "version": "0.25.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "hb0f338c_3",
+    "channel": "pkgs/main",
+    "dist_name": "libgl-1.7.0-hb0f338c_3",
+    "name": "libgl",
+    "platform": "linux-64",
+    "version": "1.7.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h722c6ac_2",
+    "channel": "pkgs/main",
+    "dist_name": "libglib-2.88.3-h722c6ac_2",
+    "name": "libglib",
+    "platform": "linux-64",
+    "version": "2.88.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "h47b2149_3",
+    "channel": "pkgs/main",
+    "dist_name": "libglvnd-1.7.0-h47b2149_3",
+    "name": "libglvnd",
+    "platform": "linux-64",
+    "version": "1.7.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "h71acf41_3",
+    "channel": "pkgs/main",
+    "dist_name": "libglx-1.7.0-h71acf41_3",
+    "name": "libglx",
+    "platform": "linux-64",
+    "version": "1.7.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 8,
+    "build_string": "h4751f2c_8",
+    "channel": "<unknown>",
+    "dist_name": "libgomp-15.2.0-h4751f2c_8",
+    "name": "libgomp",
+    "platform": "linux-64",
+    "version": "15.2.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h75a1612_0",
+    "channel": "pkgs/main",
+    "dist_name": "libiconv-1.18-h75a1612_0",
+    "name": "libiconv",
+    "platform": "linux-64",
+    "version": "1.18"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "libjpeg-turbo-3.1.3-h47b2149_0",
+    "name": "libjpeg-turbo",
+    "platform": "linux-64",
+    "version": "3.1.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h416670d_0",
+    "channel": "pkgs/main",
+    "dist_name": "libltdl-2.6.2-h416670d_0",
+    "name": "libltdl",
+    "platform": "linux-64",
+    "version": "2.6.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hb25bd0a_0",
+    "channel": "pkgs/main",
+    "dist_name": "libnl-3.11.0-hb25bd0a_0",
+    "name": "libnl",
+    "platform": "linux-64",
+    "version": "3.11.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "libnpp-11.8.0.86-0",
+    "name": "libnpp",
+    "platform": "linux-64",
+    "version": "11.8.0.86"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h5eee18b_0",
+    "channel": "pkgs/main",
+    "dist_name": "libnsl-2.0.0-h5eee18b_0",
+    "name": "libnsl",
+    "platform": "linux-64",
+    "version": "2.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/nvidia",
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "nvidia",
+    "dist_name": "libnvjpeg-11.9.0.86-0",
+    "name": "libnvjpeg",
+    "platform": "linux-64",
+    "version": "11.9.0.86"
+  },
+  {
+    "base_url": null,
+    "build_number": 0,
+    "build_string": "0",
+    "channel": "<unknown>",
+    "dist_name": "libnvjpeg-dev-11.9.0.86-0",
+    "name": "libnvjpeg-dev",
+    "platform": "linux-64",
+    "version": "11.9.0.86"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h5a08620_2",
+    "channel": "pkgs/main",
+    "dist_name": "libogg-1.3.5-h5a08620_2",
+    "name": "libogg",
+    "platform": "linux-64",
+    "version": "1.3.5"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h47b2149_2",
+    "channel": "pkgs/main",
+    "dist_name": "libopenjpeg-2.5.4-h47b2149_2",
+    "name": "libopenjpeg",
+    "platform": "linux-64",
+    "version": "2.5.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h9f10d21_1",
+    "channel": "pkgs/main",
+    "dist_name": "libopus-1.6.1-h9f10d21_1",
+    "name": "libopus",
+    "platform": "linux-64",
+    "version": "1.6.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h5739cea_1",
+    "channel": "pkgs/main",
+    "dist_name": "libpciaccess-0.19-h5739cea_1",
+    "name": "libpciaccess",
+    "platform": "linux-64",
+    "version": "0.19"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h22898a0_0",
+    "channel": "pkgs/main",
+    "dist_name": "libpng-1.6.56-h22898a0_0",
+    "name": "libpng",
+    "platform": "linux-64",
+    "version": "1.6.56"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "hcee6305_1",
+    "channel": "pkgs/main",
+    "dist_name": "librsvg-2.62.1-hcee6305_1",
+    "name": "librsvg",
+    "platform": "linux-64",
+    "version": "2.62.1"
+  },
+  {
+    "base_url": null,
+    "build_number": 13,
+    "build_string": "h5763a12_13",
+    "channel": "<unknown>",
+    "dist_name": "libsanitizer-11.4.0-h5763a12_13",
+    "name": "libsanitizer",
+    "platform": "linux-64",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "ha54c36a_1",
+    "channel": "pkgs/main",
+    "dist_name": "libsndfile-1.2.2-ha54c36a_1",
+    "name": "libsndfile",
+    "platform": "linux-64",
+    "version": "1.2.2"
+  },
+  {
+    "base_url": null,
+    "build_number": 8,
+    "build_string": "h39759b7_8",
+    "channel": "<unknown>",
+    "dist_name": "libstdcxx-15.2.0-h39759b7_8",
+    "name": "libstdcxx",
+    "platform": "linux-64",
+    "version": "15.2.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 113,
+    "build_string": "h8f596e0_113",
+    "channel": "<unknown>",
+    "dist_name": "libstdcxx-devel_linux-64-11.4.0-h8f596e0_113",
+    "name": "libstdcxx-devel_linux-64",
+    "platform": "noarch",
+    "version": "11.4.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 8,
+    "build_string": "hc03a8fd_8",
+    "channel": "<unknown>",
+    "dist_name": "libstdcxx-ng-15.2.0-hc03a8fd_8",
+    "name": "libstdcxx-ng",
+    "platform": "linux-64",
+    "version": "15.2.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h32ad74f_1",
+    "channel": "pkgs/main",
+    "dist_name": "libtheora-1.2.0-h32ad74f_1",
+    "name": "libtheora",
+    "platform": "linux-64",
+    "version": "1.2.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "hb610873_1",
+    "channel": "pkgs/main",
+    "dist_name": "libtiff-4.7.2-hb610873_1",
+    "name": "libtiff",
+    "platform": "linux-64",
+    "version": "4.7.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h5eee18b_0",
+    "channel": "pkgs/main",
+    "dist_name": "libuuid-1.41.5-h5eee18b_0",
+    "name": "libuuid",
+    "platform": "linux-64",
+    "version": "1.41.5"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h80f46ad_0",
+    "channel": "pkgs/main",
+    "dist_name": "libva-2.23.0-h80f46ad_0",
+    "name": "libva",
+    "platform": "linux-64",
+    "version": "2.23.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h536e056_1",
+    "channel": "pkgs/main",
+    "dist_name": "libvorbis-1.3.7-h536e056_1",
+    "name": "libvorbis",
+    "platform": "linux-64",
+    "version": "1.3.7"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h76b8884_0",
+    "channel": "pkgs/main",
+    "dist_name": "libvpl-2.16.0-h76b8884_0",
+    "name": "libvpl",
+    "platform": "linux-64",
+    "version": "2.16.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h4b463fa_0",
+    "channel": "pkgs/main",
+    "dist_name": "libvpx-1.16.0-h4b463fa_0",
+    "name": "libvpx",
+    "platform": "linux-64",
+    "version": "1.16.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "he6490cb_2",
+    "channel": "pkgs/main",
+    "dist_name": "libwebp-1.6.0-he6490cb_2",
+    "name": "libwebp",
+    "platform": "linux-64",
+    "version": "1.6.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hb7bb969_0",
+    "channel": "pkgs/main",
+    "dist_name": "libwebp-base-1.6.0-hb7bb969_0",
+    "name": "libwebp-base",
+    "platform": "linux-64",
+    "version": "1.6.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h9b100fa_0",
+    "channel": "pkgs/main",
+    "dist_name": "libxcb-1.17.0-h9b100fa_0",
+    "name": "libxcb",
+    "platform": "linux-64",
+    "version": "1.17.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h00c5e6d_0",
+    "channel": "pkgs/main",
+    "dist_name": "libxml2-2.15.4-h00c5e6d_0",
+    "name": "libxml2",
+    "platform": "linux-64",
+    "version": "2.15.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "libzlib-1.3.2-h47b2149_0",
+    "name": "libzlib",
+    "platform": "linux-64",
+    "version": "1.3.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h9e868ea_0",
+    "channel": "pkgs/main",
+    "dist_name": "llvm-openmp-14.0.6-h9e868ea_0",
+    "name": "llvm-openmp",
+    "platform": "linux-64",
+    "version": "14.0.6"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "llvmlite-0.50.0-pypi_0",
+    "name": "llvmlite",
+    "platform": "pypi",
+    "version": "0.50.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 5,
+    "build_string": "h7354ed3_5",
+    "channel": "pkgs/main",
+    "dist_name": "lz4-c-1.9.4-h7354ed3_5",
+    "name": "lz4-c",
+    "platform": "linux-64",
+    "version": "1.9.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "markdown-it-py-4.2.0-pypi_0",
+    "name": "markdown-it-py",
+    "platform": "pypi",
+    "version": "4.2.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "markupsafe-3.0.3-py310h47b2149_0",
+    "name": "markupsafe",
+    "platform": "linux-64",
+    "version": "3.0.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "marshmallow-3.26.2-pypi_0",
+    "name": "marshmallow",
+    "platform": "pypi",
+    "version": "3.26.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "matplotlib-3.10.9-pypi_0",
+    "name": "matplotlib",
+    "platform": "pypi",
+    "version": "3.10.9"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "matplotlib-inline-0.2.2-pypi_0",
+    "name": "matplotlib-inline",
+    "platform": "pypi",
+    "version": "0.2.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "mdurl-0.1.2-pypi_0",
+    "name": "mdurl",
+    "platform": "pypi",
+    "version": "0.1.2"
+  },
+  {
+    "base_url": null,
+    "build_number": 224,
+    "build_string": "hc2b9512_224",
+    "channel": "<unknown>",
+    "dist_name": "mkl-2022.1.0-hc2b9512_224",
+    "name": "mkl",
+    "platform": "linux-64",
+    "version": "2022.1.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h365c7f6_0",
+    "channel": "pkgs/main",
+    "dist_name": "mkl-service-2.9.0-py310h365c7f6_0",
+    "name": "mkl-service",
+    "platform": "linux-64",
+    "version": "2.9.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h64f0c63_0",
+    "channel": "pkgs/main",
+    "dist_name": "mkl_fft-2.4.0-py310h64f0c63_0",
+    "name": "mkl_fft",
+    "platform": "linux-64",
+    "version": "2.4.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h86c3e14_0",
+    "channel": "pkgs/main",
+    "dist_name": "mkl_random-1.5.0-py310h86c3e14_0",
+    "name": "mkl_random",
+    "platform": "linux-64",
+    "version": "1.5.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "moderngl-5.13.0-pypi_0",
+    "name": "moderngl",
+    "platform": "pypi",
+    "version": "5.13.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h5eee18b_0",
+    "channel": "pkgs/main",
+    "dist_name": "mpc-1.3.1-h5eee18b_0",
+    "name": "mpc",
+    "platform": "linux-64",
+    "version": "1.3.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "hcba2a6a_1",
+    "channel": "pkgs/main",
+    "dist_name": "mpfr-4.2.1-hcba2a6a_1",
+    "name": "mpfr",
+    "platform": "linux-64",
+    "version": "4.2.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h77133cf_0",
+    "channel": "pkgs/main",
+    "dist_name": "mpg123-1.33.7-h77133cf_0",
+    "name": "mpg123",
+    "platform": "linux-64",
+    "version": "1.33.7"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "mpmath-1.3.0-py310h06a4308_0",
+    "name": "mpmath",
+    "platform": "linux-64",
+    "version": "1.3.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "mypy-extensions-1.2.0-pypi_0",
+    "name": "mypy-extensions",
+    "platform": "pypi",
+    "version": "1.2.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "narwhals-2.28.0-pypi_0",
+    "name": "narwhals",
+    "platform": "pypi",
+    "version": "2.28.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "nbformat-5.11.1-pypi_0",
+    "name": "nbformat",
+    "platform": "pypi",
+    "version": "5.11.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hfaaeb4e_0",
+    "channel": "pkgs/main",
+    "dist_name": "ncurses-6.6-hfaaeb4e_0",
+    "name": "ncurses",
+    "platform": "linux-64",
+    "version": "6.6"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "nest-asyncio-1.6.0-pypi_0",
+    "name": "nest-asyncio",
+    "platform": "pypi",
+    "version": "1.6.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "networkx-3.4.2-py310h06a4308_0",
+    "name": "networkx",
+    "platform": "linux-64",
+    "version": "3.4.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ninja-1.13.2-pypi_0",
+    "name": "ninja",
+    "platform": "pypi",
+    "version": "1.13.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "numba-0.68.1-pypi_0",
+    "name": "numba",
+    "platform": "pypi",
+    "version": "0.68.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "py310h08c6c3d_3",
+    "channel": "pkgs/main",
+    "dist_name": "numpy-2.2.5-py310h08c6c3d_3",
+    "name": "numpy",
+    "platform": "linux-64",
+    "version": "2.2.5"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 3,
+    "build_string": "py310h00548fb_3",
+    "channel": "pkgs/main",
+    "dist_name": "numpy-base-2.2.5-py310h00548fb_3",
+    "name": "numpy-base",
+    "platform": "linux-64",
+    "version": "2.2.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "nvdiffrast-0.4.0-pypi_0",
+    "name": "nvdiffrast",
+    "platform": "pypi",
+    "version": "0.4.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "onnxruntime-1.23.2-pypi_0",
+    "name": "onnxruntime",
+    "platform": "pypi",
+    "version": "1.23.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "open3d-0.20.0-pypi_0",
+    "name": "open3d",
+    "platform": "pypi",
+    "version": "0.20.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "opencv-python-headless-5.0.0.93-pypi_0",
+    "name": "opencv-python-headless",
+    "platform": "pypi",
+    "version": "5.0.0.93"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "ha05cbb4_1",
+    "channel": "pkgs/main",
+    "dist_name": "openh264-2.6.0-ha05cbb4_1",
+    "name": "openh264",
+    "platform": "linux-64",
+    "version": "2.6.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h81d0f9f_2",
+    "channel": "pkgs/main",
+    "dist_name": "openjpeg-2.5.4-h81d0f9f_2",
+    "name": "openjpeg",
+    "platform": "linux-64",
+    "version": "2.5.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h1b28b03_0",
+    "channel": "pkgs/main",
+    "dist_name": "openssl-3.5.9-h1b28b03_0",
+    "name": "openssl",
+    "platform": "linux-64",
+    "version": "3.5.9"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "packaging-26.3-py310h06a4308_0",
+    "name": "packaging",
+    "platform": "linux-64",
+    "version": "26.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h3ae9cb3_0",
+    "channel": "pkgs/main",
+    "dist_name": "pango-1.58.2-h3ae9cb3_0",
+    "name": "pango",
+    "platform": "linux-64",
+    "version": "1.58.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "parso-0.8.7-pypi_0",
+    "name": "parso",
+    "platform": "pypi",
+    "version": "0.8.7"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pccm-0.4.16-pypi_0",
+    "name": "pccm",
+    "platform": "pypi",
+    "version": "0.4.16"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h9438ae6_0",
+    "channel": "pkgs/main",
+    "dist_name": "pcre2-10.49-h9438ae6_0",
+    "name": "pcre2",
+    "platform": "linux-64",
+    "version": "10.49"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pexpect-4.9.0-pypi_0",
+    "name": "pexpect",
+    "platform": "pypi",
+    "version": "4.9.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h652d24c_0",
+    "channel": "pkgs/main",
+    "dist_name": "pillow-12.3.0-py310h652d24c_0",
+    "name": "pillow",
+    "platform": "linux-64",
+    "version": "12.3.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "pyhc872135_0",
+    "channel": "pkgs/main",
+    "dist_name": "pip-26.2.2-pyhc872135_0",
+    "name": "pip",
+    "platform": "noarch",
+    "version": "26.2.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h86ba9f7_1",
+    "channel": "pkgs/main",
+    "dist_name": "pixman-0.46.4-h86ba9f7_1",
+    "name": "pixman",
+    "platform": "linux-64",
+    "version": "0.46.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "platformdirs-4.12.4-pypi_0",
+    "name": "platformdirs",
+    "platform": "pypi",
+    "version": "4.12.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "plotly-7.1.0-pypi_0",
+    "name": "plotly",
+    "platform": "pypi",
+    "version": "7.1.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "plyfile-1.1.5-pypi_0",
+    "name": "plyfile",
+    "platform": "pypi",
+    "version": "1.1.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pooch-1.9.0-pypi_0",
+    "name": "pooch",
+    "platform": "pypi",
+    "version": "1.9.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "portalocker-4.4.2-pypi_0",
+    "name": "portalocker",
+    "platform": "pypi",
+    "version": "4.4.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "prompt-toolkit-3.0.53-pypi_0",
+    "name": "prompt-toolkit",
+    "platform": "pypi",
+    "version": "3.0.53"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "protobuf-7.36.2-pypi_0",
+    "name": "protobuf",
+    "platform": "pypi",
+    "version": "7.36.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h47b2149_2",
+    "channel": "pkgs/main",
+    "dist_name": "pthread-stubs-0.3-h47b2149_2",
+    "name": "pthread-stubs",
+    "platform": "linux-64",
+    "version": "0.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "ptyprocess-0.7.0-pypi_0",
+    "name": "ptyprocess",
+    "platform": "pypi",
+    "version": "0.7.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h7354ed3_2",
+    "channel": "pkgs/main",
+    "dist_name": "pulseaudio-17.0-h7354ed3_2",
+    "name": "pulseaudio",
+    "platform": "linux-64",
+    "version": "17.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "he44e37d_2",
+    "channel": "pkgs/main",
+    "dist_name": "pulseaudio-client-17.0-he44e37d_2",
+    "name": "pulseaudio-client",
+    "platform": "linux-64",
+    "version": "17.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h545a120_2",
+    "channel": "pkgs/main",
+    "dist_name": "pulseaudio-daemon-17.0-h545a120_2",
+    "name": "pulseaudio-daemon",
+    "platform": "linux-64",
+    "version": "17.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pure-eval-0.2.4-pypi_0",
+    "name": "pure-eval",
+    "platform": "pypi",
+    "version": "0.2.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pybind11-3.1.0-pypi_0",
+    "name": "pybind11",
+    "platform": "pypi",
+    "version": "3.1.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "pycparser-3.11-py310h06a4308_0",
+    "name": "pycparser",
+    "platform": "linux-64",
+    "version": "3.11"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pydantic-2.14.2-pypi_0",
+    "name": "pydantic",
+    "platform": "pypi",
+    "version": "2.14.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pydantic-core-2.50.2-pypi_0",
+    "name": "pydantic-core",
+    "platform": "pypi",
+    "version": "2.50.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pygltflib-1.16.5-pypi_0",
+    "name": "pygltflib",
+    "platform": "pypi",
+    "version": "1.16.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pygments-2.21.0-pypi_0",
+    "name": "pygments",
+    "platform": "pypi",
+    "version": "2.21.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pymatting-1.1.16-pypi_0",
+    "name": "pymatting",
+    "platform": "pypi",
+    "version": "1.1.16"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pymeshfix-0.18.1-pypi_0",
+    "name": "pymeshfix",
+    "platform": "pypi",
+    "version": "0.18.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pyparsing-3.3.3-pypi_0",
+    "name": "pyparsing",
+    "platform": "pypi",
+    "version": "3.3.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "py310h06a4308_2",
+    "channel": "pkgs/main",
+    "dist_name": "pysocks-1.7.1-py310h06a4308_2",
+    "name": "pysocks",
+    "platform": "linux-64",
+    "version": "1.7.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "hd9cb797_1",
+    "channel": "pkgs/main",
+    "dist_name": "python-3.10.22-hd9cb797_1",
+    "name": "python",
+    "platform": "linux-64",
+    "version": "3.10.22"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "python-dateutil-3.0.0-pypi_0",
+    "name": "python-dateutil",
+    "platform": "pypi",
+    "version": "3.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pytorch",
+    "build_number": 0,
+    "build_string": "py3.10_cuda11.8_cudnn9.1.0_0",
+    "channel": "pytorch",
+    "dist_name": "pytorch-2.4.0-py3.10_cuda11.8_cudnn9.1.0_0",
+    "name": "pytorch",
+    "platform": "linux-64",
+    "version": "2.4.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pytorch",
+    "build_number": 6,
+    "build_string": "h7e8668a_6",
+    "channel": "pytorch",
+    "dist_name": "pytorch-cuda-11.8-h7e8668a_6",
+    "name": "pytorch-cuda",
+    "platform": "linux-64",
+    "version": "11.8"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pytorch",
+    "build_number": 100,
+    "build_string": "cuda",
+    "channel": "pytorch",
+    "dist_name": "pytorch-mutex-1.0-cuda",
+    "name": "pytorch-mutex",
+    "platform": "noarch",
+    "version": "1.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pyvista-0.49.2-pypi_0",
+    "name": "pyvista",
+    "platform": "pypi",
+    "version": "0.49.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pyvista-validation-0.2.2-pypi_0",
+    "name": "pyvista-validation",
+    "platform": "pypi",
+    "version": "0.2.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h591646f_0",
+    "channel": "pkgs/main",
+    "dist_name": "pyyaml-6.0.3-py310h591646f_0",
+    "name": "pyyaml",
+    "platform": "linux-64",
+    "version": "6.0.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "pyzmq-27.3.0-pypi_0",
+    "name": "pyzmq",
+    "platform": "pypi",
+    "version": "27.3.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "heabd6c6_0",
+    "channel": "pkgs/main",
+    "dist_name": "rdma-core-65.0-heabd6c6_0",
+    "name": "rdma-core",
+    "platform": "linux-64",
+    "version": "65.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hc2a1206_0",
+    "channel": "pkgs/main",
+    "dist_name": "readline-8.3-hc2a1206_0",
+    "name": "readline",
+    "platform": "linux-64",
+    "version": "8.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "referencing-0.37.0-pypi_0",
+    "name": "referencing",
+    "platform": "pypi",
+    "version": "0.37.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "regex-2026.9.29-pypi_0",
+    "name": "regex",
+    "platform": "pypi",
+    "version": "2026.9.29"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "rembg-2.0.69-pypi_0",
+    "name": "rembg",
+    "platform": "pypi",
+    "version": "2.0.69"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "py310h06a4308_1",
+    "channel": "pkgs/main",
+    "dist_name": "requests-2.34.2-py310h06a4308_1",
+    "name": "requests",
+    "platform": "linux-64",
+    "version": "2.34.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "retrying-1.4.2-pypi_0",
+    "name": "retrying",
+    "platform": "pypi",
+    "version": "1.4.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "rich-15.0.0-pypi_0",
+    "name": "rich",
+    "platform": "pypi",
+    "version": "15.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "rich-rst-2.2.0-pypi_0",
+    "name": "rich-rst",
+    "platform": "pypi",
+    "version": "2.2.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "rpds-py-0.30.0-pypi_0",
+    "name": "rpds-py",
+    "platform": "pypi",
+    "version": "0.30.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "safetensors-0.8.0-pypi_0",
+    "name": "safetensors",
+    "platform": "pypi",
+    "version": "0.8.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "scikit-image-0.25.2-pypi_0",
+    "name": "scikit-image",
+    "platform": "pypi",
+    "version": "0.25.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "scipy-1.15.3-pypi_0",
+    "name": "scipy",
+    "platform": "pypi",
+    "version": "1.15.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "scooby-0.12.1-pypi_0",
+    "name": "scooby",
+    "platform": "pypi",
+    "version": "0.12.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "setuptools-84.2.1-py310h06a4308_0",
+    "name": "setuptools",
+    "platform": "linux-64",
+    "version": "84.2.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 2,
+    "build_string": "h5594cd2_2",
+    "channel": "pkgs/main",
+    "dist_name": "shaderc-2025.5-h5594cd2_2",
+    "name": "shaderc",
+    "platform": "linux-64",
+    "version": "2025.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "shellingham-1.5.4-pypi_0",
+    "name": "shellingham",
+    "platform": "pypi",
+    "version": "1.5.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "six-1.17.0-pypi_0",
+    "name": "six",
+    "platform": "pypi",
+    "version": "1.17.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h6d1b9b4_1",
+    "channel": "pkgs/main",
+    "dist_name": "soxr-0.1.3-h6d1b9b4_1",
+    "name": "soxr",
+    "platform": "linux-64",
+    "version": "0.1.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "spconv-cu118-2.3.8-pypi_0",
+    "name": "spconv-cu118",
+    "platform": "pypi",
+    "version": "2.3.8"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h24d9097_0",
+    "channel": "pkgs/main",
+    "dist_name": "spirv-tools-2026.4-h24d9097_0",
+    "name": "spirv-tools",
+    "platform": "linux-64",
+    "version": "2026.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h795bf6d_0",
+    "channel": "pkgs/main",
+    "dist_name": "sqlite-3.53.4-h795bf6d_0",
+    "name": "sqlite",
+    "platform": "linux-64",
+    "version": "3.53.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "stack-data-0.6.3-pypi_0",
+    "name": "stack-data",
+    "platform": "pypi",
+    "version": "0.6.3"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h7354ed3_1",
+    "channel": "pkgs/main",
+    "dist_name": "svt-av1-3.1.2-h7354ed3_1",
+    "name": "svt-av1",
+    "platform": "linux-64",
+    "version": "3.1.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "py310h06a4308_1",
+    "channel": "pkgs/main",
+    "dist_name": "sympy-1.14.0-py310h06a4308_1",
+    "name": "sympy",
+    "platform": "linux-64",
+    "version": "1.14.0"
+  },
+  {
+    "base_url": null,
+    "build_number": 6,
+    "build_string": "hc4b9eeb_6",
+    "channel": "<unknown>",
+    "dist_name": "sysroot_linux-64-2.39-hc4b9eeb_6",
+    "name": "sysroot_linux-64",
+    "platform": "noarch",
+    "version": "2.39"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hdb19cb5_0",
+    "channel": "pkgs/main",
+    "dist_name": "tbb-2022.0.0-hdb19cb5_0",
+    "name": "tbb",
+    "platform": "linux-64",
+    "version": "2022.0.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "hdb19cb5_0",
+    "channel": "pkgs/main",
+    "dist_name": "tbb-devel-2022.0.0-hdb19cb5_0",
+    "name": "tbb-devel",
+    "platform": "linux-64",
+    "version": "2022.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "termcolor-3.3.0-pypi_0",
+    "name": "termcolor",
+    "platform": "pypi",
+    "version": "3.3.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h64b2be7_1",
+    "channel": "pkgs/main",
+    "dist_name": "tesseract-5.5.2-h64b2be7_1",
+    "name": "tesseract",
+    "platform": "linux-64",
+    "version": "5.5.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "texttable-1.7.2-pypi_0",
+    "name": "texttable",
+    "platform": "pypi",
+    "version": "1.7.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "tifffile-2025.5.10-pypi_0",
+    "name": "tifffile",
+    "platform": "pypi",
+    "version": "2025.5.10"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h54e0aa7_0",
+    "channel": "pkgs/main",
+    "dist_name": "tk-8.6.15-h54e0aa7_0",
+    "name": "tk",
+    "platform": "linux-64",
+    "version": "8.6.15"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "tokenizers-0.20.3-pypi_0",
+    "name": "tokenizers",
+    "platform": "pypi",
+    "version": "0.20.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "tomli-2.5.0-pypi_0",
+    "name": "tomli",
+    "platform": "pypi",
+    "version": "2.5.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pytorch",
+    "build_number": 1,
+    "build_string": "py310",
+    "channel": "pytorch",
+    "dist_name": "torchtriton-3.0.0-py310",
+    "name": "torchtriton",
+    "platform": "linux-64",
+    "version": "3.0.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pytorch",
+    "build_number": 0,
+    "build_string": "py310_cu118",
+    "channel": "pytorch",
+    "dist_name": "torchvision-0.19.0-py310_cu118",
+    "name": "torchvision",
+    "platform": "linux-64",
+    "version": "0.19.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "tornado-6.5.10-pypi_0",
+    "name": "tornado",
+    "platform": "pypi",
+    "version": "6.5.10"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "tqdm-4.70.1-pypi_0",
+    "name": "tqdm",
+    "platform": "pypi",
+    "version": "4.70.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "traitlets-5.16.1-pypi_0",
+    "name": "traitlets",
+    "platform": "pypi",
+    "version": "5.16.1"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "transformers-4.46.3-pypi_0",
+    "name": "transformers",
+    "platform": "pypi",
+    "version": "4.46.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "trimesh-5.2.0-pypi_0",
+    "name": "trimesh",
+    "platform": "pypi",
+    "version": "5.2.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "truststore-0.10.5-pypi_0",
+    "name": "truststore",
+    "platform": "pypi",
+    "version": "0.10.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "typer-0.27.3-pypi_0",
+    "name": "typer",
+    "platform": "pypi",
+    "version": "0.27.3"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "typing-inspect-0.9.0-pypi_0",
+    "name": "typing-inspect",
+    "platform": "pypi",
+    "version": "0.9.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "typing-inspection-0.4.4-pypi_0",
+    "name": "typing-inspection",
+    "platform": "pypi",
+    "version": "0.4.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "typing_extensions-4.16.0-py310h06a4308_0",
+    "name": "typing_extensions",
+    "platform": "linux-64",
+    "version": "4.16.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "tzdata-2026.6-pypi_0",
+    "name": "tzdata",
+    "platform": "pypi",
+    "version": "2026.6"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "py310h06a4308_1",
+    "channel": "pkgs/main",
+    "dist_name": "urllib3-2.8.0-py310h06a4308_1",
+    "name": "urllib3",
+    "platform": "linux-64",
+    "version": "2.8.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "usd-core-26.8-pypi_0",
+    "name": "usd-core",
+    "platform": "pypi",
+    "version": "26.8"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "utils3d-0.0.2-pypi_0",
+    "name": "utils3d",
+    "platform": "pypi",
+    "version": "0.0.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "vtk-9.7.2-pypi_0",
+    "name": "vtk",
+    "platform": "pypi",
+    "version": "9.7.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "warp-lang-1.19.0-pypi_0",
+    "name": "warp-lang",
+    "platform": "pypi",
+    "version": "1.19.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h9bbe5da_1",
+    "channel": "pkgs/main",
+    "dist_name": "wayland-1.25.0-h9bbe5da_1",
+    "name": "wayland",
+    "platform": "linux-64",
+    "version": "1.25.0"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h6789b02_0",
+    "channel": "pkgs/main",
+    "dist_name": "wayland-protocols-1.49-h6789b02_0",
+    "name": "wayland-protocols",
+    "platform": "linux-64",
+    "version": "1.49"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "wcwidth-0.9.4-pypi_0",
+    "name": "wcwidth",
+    "platform": "pypi",
+    "version": "0.9.4"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "werkzeug-3.1.9-pypi_0",
+    "name": "werkzeug",
+    "platform": "pypi",
+    "version": "3.1.9"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "py310h06a4308_0",
+    "channel": "pkgs/main",
+    "dist_name": "wheel-0.48.0-py310h06a4308_0",
+    "name": "wheel",
+    "platform": "linux-64",
+    "version": "0.48.0"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "widgetsnbextension-4.0.16-pypi_0",
+    "name": "widgetsnbextension",
+    "platform": "pypi",
+    "version": "4.0.16"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "wrapt-2.5.2-pypi_0",
+    "name": "wrapt",
+    "platform": "pypi",
+    "version": "2.5.2"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "xatlas-0.0.11-pypi_0",
+    "name": "xatlas",
+    "platform": "pypi",
+    "version": "0.0.11"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "xformers-0.0.27.post2+cu118-pypi_0",
+    "name": "xformers",
+    "platform": "pypi",
+    "version": "0.0.27.post2+cu118"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h0525522_1",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libice-1.1.2-h0525522_1",
+    "name": "xorg-libice",
+    "platform": "linux-64",
+    "version": "1.1.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h984eb1c_1",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libsm-1.2.6-h984eb1c_1",
+    "name": "xorg-libsm",
+    "platform": "linux-64",
+    "version": "1.2.6"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h65de747_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libx11-1.8.14-h65de747_0",
+    "name": "xorg-libx11",
+    "platform": "linux-64",
+    "version": "1.8.14"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h9b100fa_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxau-1.0.12-h9b100fa_0",
+    "name": "xorg-libxau",
+    "platform": "linux-64",
+    "version": "1.0.12"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h9b100fa_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxdmcp-1.1.5-h9b100fa_0",
+    "name": "xorg-libxdmcp",
+    "platform": "linux-64",
+    "version": "1.1.5"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h1ce37a7_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxext-1.3.7-h1ce37a7_0",
+    "name": "xorg-libxext",
+    "platform": "linux-64",
+    "version": "1.3.7"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h5f4defd_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxfixes-6.0.2-h5f4defd_0",
+    "name": "xorg-libxfixes",
+    "platform": "linux-64",
+    "version": "6.0.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h72d95de_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxi-1.8.4-h72d95de_0",
+    "name": "xorg-libxi",
+    "platform": "linux-64",
+    "version": "1.8.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h5f4defd_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxrender-0.9.13-h5f4defd_0",
+    "name": "xorg-libxrender",
+    "platform": "linux-64",
+    "version": "0.9.13"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h8424592_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-libxtst-1.2.6-h8424592_0",
+    "name": "xorg-libxtst",
+    "platform": "linux-64",
+    "version": "1.2.6"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "xorg-xorgproto-2025.1-h47b2149_0",
+    "name": "xorg-xorgproto",
+    "platform": "linux-64",
+    "version": "2025.1"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h140a991_0",
+    "channel": "pkgs/main",
+    "dist_name": "xz-5.8.4-h140a991_0",
+    "name": "xz",
+    "platform": "linux-64",
+    "version": "5.8.4"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 1,
+    "build_string": "h591646f_1",
+    "channel": "pkgs/main",
+    "dist_name": "yaml-0.2.5-h591646f_1",
+    "name": "yaml",
+    "platform": "linux-64",
+    "version": "0.2.5"
+  },
+  {
+    "base_url": "https://conda.anaconda.org/pypi",
+    "build_number": 0,
+    "build_string": "pypi_0",
+    "channel": "pypi",
+    "dist_name": "zipp-4.1.2-pypi_0",
+    "name": "zipp",
+    "platform": "pypi",
+    "version": "4.1.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h47b2149_0",
+    "channel": "pkgs/main",
+    "dist_name": "zlib-1.3.2-h47b2149_0",
+    "name": "zlib",
+    "platform": "linux-64",
+    "version": "1.3.2"
+  },
+  {
+    "base_url": "https://repo.anaconda.com/pkgs/main",
+    "build_number": 0,
+    "build_string": "h11fc155_0",
+    "channel": "pkgs/main",
+    "dist_name": "zstd-1.5.7-h11fc155_0",
+    "name": "zstd",
+    "platform": "linux-64",
+    "version": "1.5.7"
+  }
+]

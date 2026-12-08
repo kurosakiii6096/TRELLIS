@@ -1,0 +1,483 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>TRELLIS 期末项目报告</title><style>body{font:15px/1.9 system-ui,"Noto Sans CJK SC",sans-serif;color:#263a30;background:#f7f8f3;margin:0}article{max-width:1050px;margin:40px auto;padding:55px;background:white;border:1px solid #dfe8da;border-radius:14px}h1{font-size:29px;line-height:1.5}h2{margin-top:45px;color:#247566}h3{margin-top:30px}img{max-width:100%;border-radius:8px}table{border-collapse:collapse;width:100%;font-size:12px;margin:25px 0}td,th{border:1px solid #e0e8dd;padding:9px;text-align:left}th{background:#eef5e9}code{font-size:12px;background:#f0f3ec;padding:2px 4px;word-break:break-word}a{color:#247566}pre{overflow:auto} @media print{body{background:white}article{border:0;margin:0;padding:0}h2{break-after:avoid}table,img{break-inside:avoid}img[src="all-cases.jpg"]{max-height:none}a{text-decoration:none}}</style><article><h1>基于 TRELLIS / SLAT 的多表示三维资产生成、编辑与应用系统</h1>
+<p>课程期末项目 · 实际执行记录 · 2026-11-13</p>
+<h2>1. 项目结果</h2>
+<p>项目实现了可操作网页：上传物体图片，使用官方图像条件预训练模型生成统一 SLAT，再解码 Gaussian、Mesh、Radiance Field。网页支持相机浏览、表示专属编辑、导出、历史重开、实验 CSV 和人工评分记录。软件未修改上游 TRELLIS 算法，新增工作是共享生成流程的应用集成、原生资产序列化、编辑与受控比较。</p>
+<p>自建合成主实验已完成 <strong>20/20</strong> 张输入，覆盖五类程序化物体。额外完成 15 次预热后计时、5 次 seed 对照及 1 次步数对照。真实 RGB 咖啡照片用于上传与去背景集成验证，不混入合成主实验统计。官方 SS VAE 已完成 50 次真实更新、保存和重载。人工评价记录数为 0，未将机器生成的描述充当观察者评分。</p>
+<p><img alt="网页界面" src="web-generated.png" /></p>
+<h2>2. 问题、输入输出与算法作用</h2>
+<p>应用需求是从一张图片快速获得可查看、可保存的三维资产，并选择适合下游用途的表示。单图缺少背面信息，因此目标是条件生成，并不保证物理精确重建。</p>
+<p>流程为：<strong>物体图像 → 前景处理 → DINOv2 图像条件 → 稀疏结构生成 → SLAT 生成 → 三个格式解码器 → 对应渲染、编辑、导出</strong>。</p>
+<p><img alt="算法与应用流程" src="algorithm-flow.svg" /></p>
+<p>稀疏结构表示有效三维位置；SLAT 在这些位置上附加局部特征。两阶段 Rectified Flow 从随机噪声按图像条件采样。三个解码器共享同一次 SLAT，不为每种表示重新采样物体。图像预处理的输出是条件图像，它本身不是 SLAT。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>输入</th>
+<th>输出</th>
+<th>应用作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图像条件</td>
+<td>单张 RGB/RGBA 物体图</td>
+<td>DINOv2 特征</td>
+<td>指导生成外观和形状</td>
+</tr>
+<tr>
+<td>稀疏结构流</td>
+<td>条件、噪声</td>
+<td>活跃体素坐标</td>
+<td>确定物体占据区域</td>
+</tr>
+<tr>
+<td>SLAT 流</td>
+<td>坐标、条件、噪声</td>
+<td>稀疏位置与局部潜变量</td>
+<td>共享的生成结果</td>
+</tr>
+<tr>
+<td>格式解码</td>
+<td>同一个 SLAT</td>
+<td>Gaussian / Mesh / RF</td>
+<td>适配不同渲染和使用方式</td>
+</tr>
+<tr>
+<td>应用层</td>
+<td>原生表示、相机、编辑参数</td>
+<td>预览、资产、指标</td>
+<td>浏览、修改、导出与比较</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 实现与编辑语义</h2>
+<p>后端使用 FastAPI 和单线程 GPU 队列，静态网页使用原生 HTML/CSS/JavaScript，GLB 自由查看使用本地 Three.js。相比叠加大型前端框架，该实现减少了构建依赖，也保留清楚的修改入口。DINOv2 直接从本机官方 Torch Hub 缓存加载。RGBA 图片使用 alpha，RGB 使用本地 U2Netp CPU 前景分割；也可保留整张图片。</p>
+<p>任务目录独立，保存输入、预处理图、SLAT、三种原生 NPZ、PLY/GLB、预览和参数/指标。网页打开历史时从磁盘重载表示，编辑始终基于原始资产，导出另存新文件。NPZ 不使用 Python pickle，包含版本及构造元数据。</p>
+<table>
+<thead>
+<tr>
+<th>表示</th>
+<th>专属操作</th>
+<th>保存与重载</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gaussian</td>
+<td>不透明度、按高度裁剪；共同旋转/缩放</td>
+<td>PLY 写入变换和属性，原生 NPZ 可恢复隐藏参数</td>
+</tr>
+<tr>
+<td>Mesh</td>
+<td>三角面简化、按高度删除三角面、线框；共同旋转/缩放</td>
+<td>GLB，默认解码器顶点色；可选使用 Gaussian 外观烘焙纹理</td>
+</tr>
+<tr>
+<td>Radiance Field</td>
+<td>按高度删除叶节点、密度系数倍率；共同旋转/缩放</td>
+<td>NPZ 保存叶坐标、depth、trivec、density、特征及元数据；ZIP 携带旋转/缩放场景参数</td>
+</tr>
+</tbody>
+</table>
+<p>曝光属于显示参数，不烘焙进导出的模型。高度裁剪不会自动封闭切面。RF 旋转/缩放由项目渲染器解释，不宣称任意第三方软件可打开此格式。Gaussian PLY 的饱和 opacity logit 做有限数值保护，避免官方导出出现正无穷。RF 官方光线步进即使关闭 jitter 仍有随机深度偏移，网页版本在保留生成 RNG 状态的前提下固定渲染随机数，以便核验重载一致性。</p>
+<h2>4. 数据与实验设置</h2>
+<p>自建 20 张输入为五类（chair、table、lamp、vehicle、robot）各四个实例，由 <code>prepare_dataset.py</code> 组合几何、赋色并用 nvdiffrast 渲染，均明确标注合成数据和 CC0。它们没有使用官方示例图作为主测试输入，也没有假装来自真实采集。原始三维资产和 64³ 表面占据体素同时保留，可用于独立的训练链路验证。部分实例只改变颜色或局部结构，数据多样性有限。</p>
+<p>主实验参数：seed=1，两阶段各 25 步，CFG=5，统一 alpha 预处理。各表示预览采用 yaw=30°、pitch=15°、r=2.2、FOV=40°；三种表示的解码阶段分别计时，结构和 SLAT 生成作为共享时间单独报告。</p>
+<p>生成计时在 CUDA 同步前后使用单调时钟。每类选一个代表样本，在模型已经运行主实验后再重复三次，统计共享阶段和解码的中位数/P90。主实验每个表示的查看流程先预热一次再测三次，分辨率为 384²、SSAA=1。测量包括编辑处理、renderer 创建、GPU 渲染、CPU 回传及 PNG 编码，不等同于纯 CUDA kernel 时间或浏览器 FPS。不同表示采用不同 renderer，实测速度不能直接视为表示本身的理论优劣。</p>
+<p>断点续跑会重新加载模型。补跑进程中的首个未预热样例单列为 <code>timing_cold_start</code>；后续恢复脚本会先完整生成一个 <code>warmup</code> 任务。二者均保留，但不纳入预热重复计时表。主输入脚本的全部尝试状态为 {"failed": 1, "interrupted": 1, "complete": 20}；开发错误及中断不会从原始表删除，20/20 指最终完成的唯一输入数，并非所有开发尝试零失败。</p>
+<h2>5. 实测结果</h2>
+<p>预热后记录的共享生成时间中位数为 <strong>5.23 s</strong>，P90 为 <strong>5.47 s</strong>。共享阶段包含前景处理、图像条件、稀疏结构和 SLAT。首次模型加载、文件压缩、GLB 简化和可选纹理优化均分别记录，不归入共享采样成本。</p>
+<table>
+<thead>
+<tr>
+<th>表示</th>
+<th style="text-align: right;">解码中位数 ms</th>
+<th style="text-align: right;">解码 P90 ms</th>
+<th style="text-align: right;">主实验原生 NPZ 中位数 MiB</th>
+<th style="text-align: right;">查看流程中位数 ms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gaussian</td>
+<td style="text-align: right;">25.93</td>
+<td style="text-align: right;">31.78</td>
+<td style="text-align: right;">16.79</td>
+<td style="text-align: right;">23.14</td>
+</tr>
+<tr>
+<td>Mesh</td>
+<td style="text-align: right;">114.34</td>
+<td style="text-align: right;">162.64</td>
+<td style="text-align: right;">10.10</td>
+<td style="text-align: right;">17.60</td>
+</tr>
+<tr>
+<td>Radiance Field</td>
+<td style="text-align: right;">24.29</td>
+<td style="text-align: right;">30.58</td>
+<td style="text-align: right;">17.15</td>
+<td style="text-align: right;">23.40</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="表示比较图" src="representation-comparison.png" /></p>
+<p>NPZ 使用各自的原生属性，虽然都经过相同容器压缩，字段内容仍然不同。Gaussian 的 PLY、Mesh 的 GLB、RF 的系数格式不能直接视为同一信息的等价编码。报告同时保留原生张量字节数和文件组成。默认 GLB 为经过简化的顶点色几何，额外的纹理 GLB 结合 Gaussian 外观，不能当作裸网格大小。</p>
+<table>
+<thead>
+<tr>
+<th>表示</th>
+<th style="text-align: right;">原生张量中位数 MiB</th>
+<th style="text-align: right;">无损 NPZ 中位数 MiB</th>
+<th>已保存资产</th>
+<th style="text-align: right;">资产中位数 MiB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gaussian</td>
+<td style="text-align: right;">18.74</td>
+<td style="text-align: right;">16.79</td>
+<td>gaussian.ply</td>
+<td style="text-align: right;">22.76</td>
+</tr>
+<tr>
+<td>Mesh</td>
+<td style="text-align: right;">21.05</td>
+<td style="text-align: right;">10.10</td>
+<td>mesh.glb</td>
+<td style="text-align: right;">2.01</td>
+</tr>
+<tr>
+<td>Radiance Field</td>
+<td style="text-align: right;">18.88</td>
+<td style="text-align: right;">17.15</td>
+<td>radiance_field.npz</td>
+<td style="text-align: right;">17.15</td>
+</tr>
+</tbody>
+</table>
+<p>此处 Mesh GLB 保留约 20% 三角面、包含顶点色、未烘焙纹理；RF 直接统计无损可重载系数 NPZ，网页按需加场景元数据封装 ZIP。纹理 GLB 的 1024×1024 外观烘焙已另行实际验证，见 <code>texture-verification.json</code>，不与默认 GLB 存储列混用。</p>
+<table>
+<thead>
+<tr>
+<th>输入</th>
+<th style="text-align: right;">共享生成 s</th>
+<th style="text-align: right;">总处理 s（含加载/导出/预览）</th>
+<th style="text-align: right;">原始 Mesh 三角面</th>
+<th style="text-align: right;">Gaussian 数量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chair_01</td>
+<td style="text-align: right;">5.39</td>
+<td style="text-align: right;">65.63</td>
+<td style="text-align: right;">396,786</td>
+<td style="text-align: right;">226,240</td>
+</tr>
+<tr>
+<td>chair_02</td>
+<td style="text-align: right;">5.02</td>
+<td style="text-align: right;">18.77</td>
+<td style="text-align: right;">428,296</td>
+<td style="text-align: right;">241,600</td>
+</tr>
+<tr>
+<td>chair_03</td>
+<td style="text-align: right;">5.23</td>
+<td style="text-align: right;">21.29</td>
+<td style="text-align: right;">495,122</td>
+<td style="text-align: right;">289,344</td>
+</tr>
+<tr>
+<td>chair_04</td>
+<td style="text-align: right;">5.07</td>
+<td style="text-align: right;">20.47</td>
+<td style="text-align: right;">472,666</td>
+<td style="text-align: right;">271,616</td>
+</tr>
+<tr>
+<td>table_01</td>
+<td style="text-align: right;">5.08</td>
+<td style="text-align: right;">29.48</td>
+<td style="text-align: right;">715,854</td>
+<td style="text-align: right;">390,912</td>
+</tr>
+<tr>
+<td>table_02</td>
+<td style="text-align: right;">5.34</td>
+<td style="text-align: right;">41.62</td>
+<td style="text-align: right;">965,584</td>
+<td style="text-align: right;">525,312</td>
+</tr>
+<tr>
+<td>table_03</td>
+<td style="text-align: right;">5.21</td>
+<td style="text-align: right;">34.71</td>
+<td style="text-align: right;">880,484</td>
+<td style="text-align: right;">474,304</td>
+</tr>
+<tr>
+<td>table_04</td>
+<td style="text-align: right;">5.85</td>
+<td style="text-align: right;">45.70</td>
+<td style="text-align: right;">1,173,132</td>
+<td style="text-align: right;">627,264</td>
+</tr>
+<tr>
+<td>lamp_01</td>
+<td style="text-align: right;">5.29</td>
+<td style="text-align: right;">22.10</td>
+<td style="text-align: right;">477,568</td>
+<td style="text-align: right;">310,624</td>
+</tr>
+<tr>
+<td>lamp_02</td>
+<td style="text-align: right;">5.02</td>
+<td style="text-align: right;">25.13</td>
+<td style="text-align: right;">528,818</td>
+<td style="text-align: right;">366,752</td>
+</tr>
+<tr>
+<td>lamp_03</td>
+<td style="text-align: right;">5.19</td>
+<td style="text-align: right;">24.57</td>
+<td style="text-align: right;">522,112</td>
+<td style="text-align: right;">335,168</td>
+</tr>
+<tr>
+<td>lamp_04</td>
+<td style="text-align: right;">5.35</td>
+<td style="text-align: right;">26.40</td>
+<td style="text-align: right;">572,844</td>
+<td style="text-align: right;">395,008</td>
+</tr>
+<tr>
+<td>vehicle_01</td>
+<td style="text-align: right;">5.24</td>
+<td style="text-align: right;">34.78</td>
+<td style="text-align: right;">761,038</td>
+<td style="text-align: right;">474,848</td>
+</tr>
+<tr>
+<td>vehicle_02</td>
+<td style="text-align: right;">5.28</td>
+<td style="text-align: right;">39.28</td>
+<td style="text-align: right;">897,872</td>
+<td style="text-align: right;">524,320</td>
+</tr>
+<tr>
+<td>vehicle_03</td>
+<td style="text-align: right;">5.26</td>
+<td style="text-align: right;">34.06</td>
+<td style="text-align: right;">769,908</td>
+<td style="text-align: right;">474,816</td>
+</tr>
+<tr>
+<td>vehicle_04</td>
+<td style="text-align: right;">5.26</td>
+<td style="text-align: right;">38.35</td>
+<td style="text-align: right;">893,492</td>
+<td style="text-align: right;">524,096</td>
+</tr>
+<tr>
+<td>robot_01</td>
+<td style="text-align: right;">5.37</td>
+<td style="text-align: right;">19.92</td>
+<td style="text-align: right;">413,184</td>
+<td style="text-align: right;">246,624</td>
+</tr>
+<tr>
+<td>robot_02</td>
+<td style="text-align: right;">5.17</td>
+<td style="text-align: right;">18.80</td>
+<td style="text-align: right;">405,228</td>
+<td style="text-align: right;">238,432</td>
+</tr>
+<tr>
+<td>robot_03</td>
+<td style="text-align: right;">5.31</td>
+<td style="text-align: right;">19.56</td>
+<td style="text-align: right;">411,388</td>
+<td style="text-align: right;">240,224</td>
+</tr>
+<tr>
+<td>robot_04</td>
+<td style="text-align: right;">4.91</td>
+<td style="text-align: right;">18.09</td>
+<td style="text-align: right;">409,124</td>
+<td style="text-align: right;">237,856</td>
+</tr>
+</tbody>
+</table>
+<p>所有案例的并排图见下图，每行从左到右为输入、Gaussian、Mesh 法线和 RF。它们提供可复查的视觉证据，不将法线色误当成 Mesh 纹理质量。</p>
+<p><img alt="全部自选案例" src="all-cases.jpg" /></p>
+<h3>代表案例的实际观察</h3>
+<p>椅子 <code>chair_01</code> 的靠背横杆和四腿在三个解码中均可辨认，轮廓边缘和细杆表面仍有平滑或小幅变形。机器人 <code>robot_01</code> 保留头、躯干、双脚和天线，但手端被补成近似圆球，与输入的硬边几何不同。车辆 <code>vehicle_01</code> 保留车厢、车轮与窗户，轮胎和轮毂更圆滑；这些现象不能用“管线运行成功”掩盖为精确几何复原。</p>
+<p>真实咖啡照片可生成杯、碟和勺的组合，不过背景分割将多个主体保留为一个资产，杯碟接触与勺子附近出现不规则表面。Gaussian 与 RF 的外观接近，Mesh 法线图更容易看出这些几何起伏；其彩色法线不是原图纹理。下图是工程实现者的定性观察，未当作多观察者评分或客观质量指标。</p>
+<p><img alt="代表性输出与质量边界" src="representative-review.jpg" /></p>
+<h3>参数对照</h3>
+<p>seed=7 的对照保留相同输入与采样步数，输出不同几何属于条件生成随机性；不能把这种波动全部归因于表示。各对照文件与预览均随实验表保存。</p>
+<table>
+<thead>
+<tr>
+<th>输入</th>
+<th style="text-align: right;">seed</th>
+<th style="text-align: right;">共享生成 s</th>
+<th style="text-align: right;">Mesh 三角面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chair_01</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">5.42</td>
+<td style="text-align: right;">407,928</td>
+</tr>
+<tr>
+<td>table_01</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">5.09</td>
+<td style="text-align: right;">681,262</td>
+</tr>
+<tr>
+<td>lamp_01</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">5.24</td>
+<td style="text-align: right;">472,028</td>
+</tr>
+<tr>
+<td>vehicle_01</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">5.24</td>
+<td style="text-align: right;">775,446</td>
+</tr>
+<tr>
+<td>robot_01</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">4.87</td>
+<td style="text-align: right;">381,884</td>
+</tr>
+</tbody>
+</table>
+<p>12 步对照作为独立参数实验保存，不与 25 步主结果混合；采样步数减少通常缩短采样时间，视觉质量是否降低应结合对应图像观察，不仅根据速度下结论。</p>
+<table>
+<thead>
+<tr>
+<th>输入</th>
+<th style="text-align: right;">两阶段各自步数</th>
+<th style="text-align: right;">共享生成 s</th>
+<th style="text-align: right;">Mesh 三角面</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chair_01</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">5.39</td>
+<td style="text-align: right;">396,786</td>
+</tr>
+<tr>
+<td>chair_01</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">2.68</td>
+<td style="text-align: right;">391,508</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="25 步与 12 步对照：输入、Gaussian、Mesh 法线、RF" src="steps-comparison.jpg" /></p>
+<h2>6. 训练验证</h2>
+<p>训练模块为官方 <code>SparseStructureVaeTrainer</code>，结构沿用官方 SS VAE 配置，初始化官方 encoder/decoder 权重。20 个三维样本全部通过官方 <code>SparseStructure.get_instance</code> 读取，输入形状为 1×64×64×64。自建数据未获得美学评分，以 0 作未评分标记，配置阈值显式设为 0；没有编造分数。</p>
+<p>训练使用单 RTX 4090，batch=1、float32、AdamW(lr=1e-4)，Dice + 0.001 KL，50 步。与官方默认配置的调整还包括数据线程=0、快照样本减少、每步日志和第 50 步保存。子类仅限制数据线程与快照数量，损失、更新、EMA 和检查点格式使用官方实现。</p>
+<p>实际优化器调用 <strong>50</strong> 次，重载后优化器 step 为 <strong>50</strong>。encoder 第一参数最大变化为 0.00160898，decoder 为 0.00276232；模型检查点重载前后参数逐元素一致。此次训练与快照总耗时 33.38 s。loss 首步 0.00008852，末步 0.00037603，没有据此宣称 loss 单调下降或训练已经收敛。</p>
+<p><img alt="真实训练 loss" src="loss.png" /></p>
+<p>这是小规模微调/链路验证，证明真实读取数据、前向、反向、参数更新、保存和重载均可运行，不是 50 万资产的完整预训练复现。三表示生成应用仍使用官方公开权重。纹理 GLB 的 2,500 次优化属于后处理，也未计为模型训练。</p>
+<h2>7. 应用适配性与限制</h2>
+<table>
+<thead>
+<tr>
+<th>需求</th>
+<th>Gaussian</th>
+<th>Mesh</th>
+<th>Radiance Field</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>带外观的新视角查看</td>
+<td>支持，对应 splat renderer</td>
+<td>支持顶点色或纹理，法线预览便于看形状</td>
+<td>支持体渲染</td>
+</tr>
+<tr>
+<td>显式表面和几何编辑</td>
+<td>不直接提供表面拓扑</td>
+<td>直接提供三角面，便于简化和软件导入</td>
+<td>不直接提供表面拓扑</td>
+</tr>
+<tr>
+<td>通用资产软件导入</td>
+<td>需要 Gaussian 专用支持</td>
+<td>GLB 通用程度较高</td>
+<td>当前依赖项目重载器</td>
+</tr>
+<tr>
+<td>本系统可控参数</td>
+<td>不透明度、裁剪、变换</td>
+<td>简化、裁剪、变换、纹理烘焙</td>
+<td>系数倍率、裁剪、场景变换</td>
+</tr>
+</tbody>
+</table>
+<p>单图看不见的部分是模型补全；薄杆、细缝、遮挡和照片背景都可能导致错误。合成输入主体明确、背景简单，因此 20 例成功不意味着在任意照片上可靠。真实照片案例说明 RGB 分支可运行，其分割与生成质量仍需人工检查。</p>
+<p>本次实际遇到并修复的问题包括：原 PyTorch/MKL 符号错误、CUDA/GCC 组合兼容、PLY mmap 在原路径截断重写时导致 Bad address、从 pretrained 构造的 pipeline 缺省 rembg_session 属性、RF 随机采样影响重载像素一致性，以及 Conda 激活时 nounset/既有 HOST 变量干扰启动。失败开发记录保留，未悄悄替换成功率分母；主实验按 20 个唯一输入及固定配置统计，开发中断和重试在完整 experiments.json 中单独可查。</p>
+<p>当前环境仍有记录在案的 Conda 原生包约束不一致；完整推理和训练验证均已通过，但迁移时应建立依赖一致的新环境。人工评分、真实照片大规模评测和有真值的几何指标尚不作为本报告结论；网页已提供后续采集入口。</p>
+<h2>8. 验收与演示</h2>
+<table>
+<thead>
+<tr>
+<th>项目要求</th>
+<th>已提供的证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>算法复现与理解</td>
+<td>官方版本、权重 revision、共享采样/三解码、官方示例和本报告</td>
+</tr>
+<tr>
+<td>真实训练与推理</td>
+<td>50 次更新、loss、检查点及重载；自建输入和真实 RGB 案例</td>
+</tr>
+<tr>
+<td>自选任务应用</td>
+<td>20 张合成物体输入、三种原生资产、统一生成/编辑网页</td>
+</tr>
+<tr>
+<td>参数和输出调整</td>
+<td>seed/步数对照、表示专属编辑、PLY/GLB/RF ZIP</td>
+</tr>
+<tr>
+<td>可现场展示</td>
+<td>上传→生成→切换→调整→导出，历史结果作为备用演示</td>
+</tr>
+<tr>
+<td>实验分析</td>
+<td>原始 CSV/JSON、并排图、计时/存储图、适配矩阵和限制</td>
+</tr>
+</tbody>
+</table>
+<p>原生张量保存/重载、相同相机渲染、真实裁剪、变换、PLY 有限数值、RF 编辑导出及接口共 <strong>11 项测试通过</strong>（<code>tests.log</code>）。真实浏览器已验证 RGB 上传、前景处理、三种编辑下载、Mesh WebGL/线框和手机宽度布局，无 JavaScript 错误（<code>browser-verification.json</code>）；纹理 GLB 又经网页单独烘焙下载并重载为 1024×1024 纹理（<code>texture-http-verification.json</code>）。</p>
+<p>所有已完成任务的资产 ZIP 已核验 CRC、完整任务状态和指标一致性（<code>archive-verification.json</code>，及最终新生成样例 <code>final-generation-verification.json</code>）。网页在下载包就绪后才将任务置为完成；包中的任务记录同样为完成态，避免将打包时的中间状态交付给使用者。</p>
+<p>建议 3–5 分钟演示：先打开一个历史资产切换三表示；上传一张新图并解释共享 SLAT；修改 Gaussian 不透明度、Mesh 简化和 RF 高度裁剪；导出一个文件；最后展示实验表、训练 loss 和已知限制。若现场生成等待，使用历史记录演示交互，同时显示新任务进度。</p>
+<h2>9. 可复现性与参考</h2>
+<ul>
+<li>上游代码：Microsoft TRELLIS，commit <code>193e0502b5cb3eb5997ec457d5340e95d09b158e</code>。</li>
+<li>模型：<code>microsoft/TRELLIS-image-large</code>，revision <code>25e0d31ffbebe4b5a97464dd851910efc3002d96</code>，权重 SHA256 另存。</li>
+<li>Python 3.10、PyTorch 2.4.0、CUDA build 11.8、xformers 0.0.27.post2+cu118，RTX 4090 24 GB。</li>
+<li>论文：Xiang et al., <em>Structured 3D Latents for Scalable and Versatile 3D Generation</em>, arXiv:2412.01506v3。</li>
+<li>上游代码和数据说明：<a href="https://github.com/microsoft/TRELLIS">https://github.com/microsoft/TRELLIS</a>。</li>
+<li>应用操作和修改入口：<code>trellis_studio/README.md</code>；实际原始数据：<code>reports/experiments.csv</code>、<code>runs/*/metrics.json</code>；训练证据：<code>training/ss_vae/verification.json</code>、<code>loss.csv</code>、<code>ckpts/</code>。</li>
+</ul></article></html>

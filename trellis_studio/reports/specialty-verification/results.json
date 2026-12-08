@@ -1,0 +1,46 @@
+{
+  "task_id": "f117ff4da52b4e08",
+  "workbenches": [
+    "gaussian",
+    "mesh",
+    "radiance_field"
+  ],
+  "edits": [
+    {
+      "kind": "gaussian",
+      "action": "scale_and_opacity",
+      "result": "点基元：226,240 / 226,240 · 本次清理 0 点 · 当前尺寸 1.65×"
+    },
+    {
+      "kind": "gaussian",
+      "action": "undo_redo_and_independent_state",
+      "passed": true
+    },
+    {
+      "kind": "gaussian",
+      "action": "remove_low_contribution_points",
+      "removed": 50144,
+      "ply_points": 176096
+    },
+    {
+      "kind": "gaussian",
+      "action": "local_color",
+      "changed_points": 133282
+    },
+    {
+      "kind": "mesh",
+      "action": "surface_displacement",
+      "preview_pixel_difference": 4.925281665943287,
+      "glb_vertices": 198372
+    },
+    {
+      "kind": "radiance_field",
+      "action": "space_slab_density_and_volume_views",
+      "section_leaves": 2080,
+      "color_alpha_difference": 44.846107765480326,
+      "alpha_depth_difference": 30.89935980902778
+    }
+  ],
+  "browser_errors": [],
+  "mobile_no_horizontal_overflow": true
+}

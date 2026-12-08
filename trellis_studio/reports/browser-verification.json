@@ -1,0 +1,15 @@
+{
+  "real_photo_run": "3500842db704427c",
+  "upload": true,
+  "foreground_preprocessing": true,
+  "representations": [
+    "gaussian",
+    "mesh",
+    "radiance_field"
+  ],
+  "edited_exports": true,
+  "mesh_webgl": true,
+  "wireframe": true,
+  "mobile_no_overflow": true,
+  "javascript_errors": []
+}

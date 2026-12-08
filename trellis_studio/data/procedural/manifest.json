@@ -1,0 +1,302 @@
+[
+  {
+    "id": "chair_01",
+    "category": "chair",
+    "image": "procedural/images/chair_01.png",
+    "mesh": "procedural/meshes/chair_01.ply",
+    "sha256": "e7d431e0e2e8754878baa4a23ecdd232d1eb3321fd956977d8134e27ef67a5d0",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5254,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "chair_02",
+    "category": "chair",
+    "image": "procedural/images/chair_02.png",
+    "mesh": "procedural/meshes/chair_02.ply",
+    "sha256": "15588f1f2b9e736f4d3a93584ca787dfd42a0b33bff971b9e508fdf902067761",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5926,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "chair_03",
+    "category": "chair",
+    "image": "procedural/images/chair_03.png",
+    "mesh": "procedural/meshes/chair_03.ply",
+    "sha256": "1a1fd2004e9506dc389b7a8ae4ac232b6f2aac0dba055e60403cfb9fad650779",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5882,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "chair_04",
+    "category": "chair",
+    "image": "procedural/images/chair_04.png",
+    "mesh": "procedural/meshes/chair_04.ply",
+    "sha256": "482bc1261928536f1af79953ff3fbd18ebb28d589a2db7cf286c5afb8ac1129a",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5834,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "table_01",
+    "category": "table",
+    "image": "procedural/images/table_01.png",
+    "mesh": "procedural/meshes/table_01.ply",
+    "sha256": "aef0887f7dd6c919d9fc6154626e4c48fc3ab0e4d10aeab75b271c716a18b4ce",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 9306,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "table_02",
+    "category": "table",
+    "image": "procedural/images/table_02.png",
+    "mesh": "procedural/meshes/table_02.ply",
+    "sha256": "44df5a2a2414ff10189d3c3cc4368d233407d60487bb4a4fb7bf77b55c02fad0",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 12948,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "table_03",
+    "category": "table",
+    "image": "procedural/images/table_03.png",
+    "mesh": "procedural/meshes/table_03.ply",
+    "sha256": "1ca63395aaaa4b14ea185bae08aa2effa810b4a333417db1ee54192b904fb876",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 10062,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "table_04",
+    "category": "table",
+    "image": "procedural/images/table_04.png",
+    "mesh": "procedural/meshes/table_04.ply",
+    "sha256": "d71d0c38bab684bec3f7c5241109b8b6a12c3f16ff6c056035a009ca20ddd5c6",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 14104,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "lamp_01",
+    "category": "lamp",
+    "image": "procedural/images/lamp_01.png",
+    "mesh": "procedural/meshes/lamp_01.ply",
+    "sha256": "cde1203c85b4a714c4631002b66e02f1bc5398713c22eee99a104e5a77589583",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 6245,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "lamp_02",
+    "category": "lamp",
+    "image": "procedural/images/lamp_02.png",
+    "mesh": "procedural/meshes/lamp_02.ply",
+    "sha256": "46cb43bc073734c730bd5269ab1f910183e26395d5f8b45060ab33990828a633",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 6655,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "lamp_03",
+    "category": "lamp",
+    "image": "procedural/images/lamp_03.png",
+    "mesh": "procedural/meshes/lamp_03.ply",
+    "sha256": "07cf9a331586670c4e118e1ad93134ebd6db3a78c828d308bab4bac4a506a9bf",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 7038,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "lamp_04",
+    "category": "lamp",
+    "image": "procedural/images/lamp_04.png",
+    "mesh": "procedural/meshes/lamp_04.ply",
+    "sha256": "6688a59c637e060d224f0ca0516344e956a163918f969111b956701157b97d31",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 7366,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "vehicle_01",
+    "category": "vehicle",
+    "image": "procedural/images/vehicle_01.png",
+    "mesh": "procedural/meshes/vehicle_01.ply",
+    "sha256": "0a6980da74c621ce4497c85b44f8eff9d60a7d817c16756ed9483ec5e20aa1f0",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 11765,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "vehicle_02",
+    "category": "vehicle",
+    "image": "procedural/images/vehicle_02.png",
+    "mesh": "procedural/meshes/vehicle_02.ply",
+    "sha256": "fab89315393a905cf0254f9e3e481d51ff645a91bc5e9c7c420e91403902acb1",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 12916,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "vehicle_03",
+    "category": "vehicle",
+    "image": "procedural/images/vehicle_03.png",
+    "mesh": "procedural/meshes/vehicle_03.ply",
+    "sha256": "cf659904ba1773a62c0a5bf0c9274d1d869d56d3dd7eee8ded0d482e36df5bf7",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 11765,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "vehicle_04",
+    "category": "vehicle",
+    "image": "procedural/images/vehicle_04.png",
+    "mesh": "procedural/meshes/vehicle_04.ply",
+    "sha256": "2ef5224516c4b9297b76b5945e9b892983d5b084dca018c7725ae8337bc85f9a",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 12916,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "robot_01",
+    "category": "robot",
+    "image": "procedural/images/robot_01.png",
+    "mesh": "procedural/meshes/robot_01.ply",
+    "sha256": "7acb5eeaf5d081ac265ed53e7e2b6076d1948b76200be46de269c1c4dacc5dc0",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5907,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "robot_02",
+    "category": "robot",
+    "image": "procedural/images/robot_02.png",
+    "mesh": "procedural/meshes/robot_02.ply",
+    "sha256": "89a2f690077dda1075b1c8f540c1ab783b4f20118eb25c5cdad83f93749432e2",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5907,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "robot_03",
+    "category": "robot",
+    "image": "procedural/images/robot_03.png",
+    "mesh": "procedural/meshes/robot_03.ply",
+    "sha256": "79e011fe52a3f9c98c57be2e5921178954915a463dc8156dd0f4adc160df5101",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5907,
+    "resolution": [
+      512,
+      512
+    ]
+  },
+  {
+    "id": "robot_04",
+    "category": "robot",
+    "image": "procedural/images/robot_04.png",
+    "mesh": "procedural/meshes/robot_04.ply",
+    "sha256": "7b370ee67f057b5eb5daa383a3b851bdd4fe9bbc4ebfe81c0178bb1b435efbf0",
+    "source": "procedurally authored by prepare_dataset.py",
+    "license": "CC0-1.0",
+    "synthetic": true,
+    "voxel_count": 5907,
+    "resolution": [
+      512,
+      512
+    ]
+  }
+]

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>TRELLIS Studio · 三维资产实验室</title>
+<link href="/static/style.css?v=20261128-metalpunk3" rel="stylesheet"/>
+<link href="/static/bauhaus.css?v=20261128-metalpunk3" rel="stylesheet"/>
+<link href="/static/metallic-punk.css?v=20261128-metalpunk3" rel="stylesheet"/>
+<script type="importmap">{"imports":{"three":"/static/vendor/three.module.js"}}</script>
+<link href="/static/specialty.css?v=20261204-implementation6" rel="stylesheet"/></head>
+<body>
+<aside class="rail">
+<a class="brand" href="/" title="TRELLIS Studio"><span class="brand-icon">T</span><span>TRELLIS<small>STUDIO / 三维资产实验室</small></span></a>
+<div class="rail-label">工作空间</div>
+<button class="nav active" data-page="workspace"><span>◈</span> 生成与编辑 <span class="key">01</span></button>
+<button class="nav" data-page="experiments"><span>▥</span> 实验与记录 <span class="key">02</span></button>
+<button class="nav" data-page="guide"><span>▤</span> 项目说明 <span class="key">03</span></button>
+<div class="rail-label history-heading">最近的资产 <button id="refresh-history" title="刷新历史">↻</button></div>
+<div class="history" id="history"><p class="muted">生成的资产会保存在这里</p></div>
+<div class="rail-bottom"><span class="live-dot"></span><span id="connection">连接本地服务</span><small>单张图片 · 同一个 SLAT · 三种表示</small></div>
+</aside>
+<main>
+<header><div class="breadcrumb">工作空间 <span>/</span> <b id="page-label">生成与编辑</b></div><div class="header-right"><span class="pill">TRELLIS · image-large</span><span class="local-mark">● 本地运行</span></div></header>
+<section class="page active" id="workspace">
+<div class="page-heading"><div><div class="eyebrow">IMAGE TO 3D / 01</div><h1>让一张图片，拥有三个维度。</h1><p>生成一次，在 Gaussian、Mesh 与 Radiance Field 之间探索。</p></div><span class="outline-tag">课程项目 · 可交互原型</span></div>
+<div class="studio-layout">
+<div class="input-column">
+<section class="panel input-panel">
+<div class="panel-heading"><h2><span class="step">1</span> 输入物体图片</h2><button class="text-button" id="clear-input">清除</button></div>
+<label class="drop-zone" for="file-input" id="drop-zone"><input accept="image/png,image/jpeg,image/webp" hidden="" id="file-input" type="file"/><div id="upload-prompt"><div class="upload-icon">↥</div><b>拖入图片，或点击上传</b><p>PNG / JPEG · 最大 20 MB</p><span>单个主体、完整轮廓，效果更好</span></div><img alt="输入图片" hidden="" id="input-preview"/></label>
+<div class="input-caption" id="input-caption">从你熟悉的物体开始</div>
+<label class="toggle-line multi-view-toggle"><input id="multi-view-mode" type="checkbox"/><span>用同一物体的多角度照片生成</span><small>2–4 张，建议正面、侧面和背面</small></label>
+<div class="multi-view-panel" id="multi-view-panel" hidden>
+  <label class="secondary compact multi-view-picker" for="multi-file-input">选择 / 替换多角度照片<input accept="image/png,image/jpeg,image/webp" hidden id="multi-file-input" type="file" multiple/></label>
+  <div class="multi-view-list" id="multi-view-list"><span class="muted">开启多视图后选择 2–4 张照片</span></div>
+  <label class="field-label" for="multi-view-mode-select">多视图融合 <select id="multi-view-mode-select"><option value="multidiffusion">多视图融合，细节更一致</option><option value="stochastic">逐步轮换视角，速度更快</option></select></label>
+  <p class="tiny muted">视角标签只记录照片方向，官方模型按多视图采样融合，不使用相机标定参数。</p>
+</div>
+<label class="check"><input checked="" id="remove-bg" type="checkbox"/><span>自动处理前景</span><small>透明图片直接使用 alpha</small></label>
+<details class="examples"><summary>或者，试一个自建示例 <span>合成物体集</span></summary><div class="example-grid" id="examples"></div></details>
+</section>
+<section class="panel settings-panel">
+<div class="panel-heading"><h2><span class="step">2</span> 生成设置</h2><span class="tiny muted">可重复的生成</span></div>
+<label class="field-label" for="seed">随机种子 <button class="text-button" id="random-seed">随机 ↗</button></label><input class="number-input" id="seed" max="2147483647" min="0" type="number" value="1"/>
+<label class="field-label" for="steps">采样步数 <output id="steps-value">25</output></label><input id="steps" max="50" min="4" type="range" value="25"/><div class="range-hints"><span>更快</span><span>更多采样</span></div>
+<details class="advanced"><summary>高级参数</summary><label class="field-label" for="cfg">图像引导强度 <output id="cfg-value">5</output></label><input id="cfg" max="12" min="0" step="0.5" type="range" value="5"/><p class="tiny muted">同时用于结构与 SLAT 阶段。更高不一定更好。</p></details>
+<button class="primary" id="generate"><span>开始生成三维资产</span><span>↗</span></button>
+<div class="generation-note">首次加载较慢；生成完成后可持续编辑和导出。</div>
+</section>
+<section class="panel preprocess-panel" hidden="" id="preprocess-panel"><h2>模型实际看到的图片</h2><img alt="预处理图像" id="preprocess-preview"/><p class="tiny muted">裁切、缩放并处理背景后的条件图像</p></section>
+</div>
+<div class="result-column">
+<div aria-label="选择编辑工作台" class="representation-choices">
+<button aria-pressed="true" class="representation-choice" data-choose-kind="gaussian"><strong>01 / Gaussian</strong><b>改外观与细节</b><small>调整高斯大小、局部颜色与透明度，清理低贡献杂点</small></button>
+<button aria-pressed="false" class="representation-choice" data-choose-kind="mesh"><strong>02 / Mesh</strong><b>改形状与面数</b><small>推拉表面、平滑与减面，检查可导出的真实几何</small></button>
+<button aria-pressed="false" class="representation-choice" data-choose-kind="radiance_field"><strong>03 / Radiance Field</strong><b>改空间与密度</b><small>保留空间薄层、调节局部密度，观察体渲染变化</small></button></div><section class="panel viewer-panel">
+<div class="viewer-toolbar"><div class="representation-tabs"><button class="rep active" data-kind="gaussian">Gaussian<span>外观</span></button><button class="rep" data-kind="mesh">Mesh<span>几何</span></button><button class="rep" data-kind="radiance_field">Radiance Field<span>体渲染</span></button></div><div class="viewer-actions"><button aria-pressed="false" class="compare-toggle" id="compare-toggle">原始 / 修改对比</button><button class="icon-button" id="background-toggle" title="切换背景">◐</button></div></div>
+<div class="viewport" id="viewport"><div class="viewport-grid"></div><img alt="三维表示预览" draggable="false" hidden="" id="render-image"/><div hidden="" id="mesh-canvas"></div><div class="empty-state" id="empty-state"><div class="wire-cube"><i></i><i></i><i></i></div><h3>你的下一个三维物体</h3><p>上传图片并生成，或从左侧打开已有资产。</p><div class="empty-pipeline"><span>图片</span><b>→</b><span>SLAT</span><b>→</b><span>三种表示</span></div></div><div class="viewport-label" id="viewport-label">3D WORKSPACE</div><div class="render-busy" hidden="" id="render-busy">更新视图…</div><div class="view-hint" hidden="" id="view-hint">拖动旋转 · 滚轮缩放</div><div class="axis-label">Z ↑ <span>X →</span></div><div class="render-legend" hidden="" id="render-legend"></div></div>
+<div class="viewer-footer"><span id="representation-description">Gaussian：用带颜色的三维高斯呈现物体外观</span><button class="text-button" hidden="" id="open-mesh">GLB 自由查看 ↗</button><button class="text-button" id="reset-view">重置视角 ↺</button></div>
+<div class="preview-tools"><span>实时报数</span><span id="asset-stats">生成后显示当前资产数量</span></div>
+<div class="camera-controls"><label>水平角 <input id="yaw" max="180" min="-180" type="range" value="30"/><output id="yaw-value">30°</output></label><label>俯仰角 <input id="pitch" max="75" min="-75" type="range" value="15"/><output id="pitch-value">15°</output></label><label>距离 <input id="distance" max="4" min="1.4" step="0.1" type="range" value="2.2"/></label></div>
+</section>
+<div class="progress-panel" hidden="" id="task-progress"><span class="spinner"></span><div><b id="progress-message">任务已排队</b><div class="progress-track"><i id="progress-bar"></i></div></div><span id="progress-number">0%</span></div>
+<section class="panel edit-panel">
+<div class="panel-heading edit-heading"><h2><span class="step">3</span> 资产编辑 <span class="edit-kind" id="edit-kind">Gaussian</span></h2><div class="history-actions"><button aria-label="撤销" class="secondary compact" disabled="" id="undo-edit" type="button">↶ 撤销</button><button aria-label="重做" class="secondary compact" disabled="" id="redo-edit" type="button">↷ 重做</button><button class="secondary compact" id="reset-edits" type="button">恢复原始</button></div></div>
+<div class="edit-guidance"><strong>当前表示单独编辑</strong><span>先选专属操作，再调整局部范围；支持撤销、对比与导出。</span></div><section class="specialty-workbench" data-kind="gaussian" id="specialty-workbench">
+<div class="specialty-intro"><div class="role-eyebrow" id="role-eyebrow">外观基元 / GAUSSIAN</div><h3 id="role-title">调整外观，保留细节</h3><p id="role-description"></p><div class="specialty-tasks" id="specialty-tasks"></div></div>
+<p class="scope-indicator" id="scope-indicator">作用范围：整个资产</p>
+<div class="kind-control" data-for="gaussian" id="gaussian-tools"><div class="control-grid" id="gaussian-controls">
+<label class="edit-field">高斯大小 <output id="gs_size-value">1.00×</output><input id="gs_size" max="3" min="0.25" step="0.05" type="range" value="1"/><small>改变高斯覆盖范围；小一些更细碎，大一些更柔和。不会生成三角面。</small></label>
+<label class="edit-field">清理阈值 <output id="gs_prune-value">0%</output><input id="gs_prune" max="0.95" min="0" step="0.01" type="range" value="0"/><small>删除原始点不透明度低于此值的高斯；观察真实点数变化。</small></label>
+<label class="edit-field kind-control" data-for="gaussian">Gaussian 点不透明度 <output id="opacity-value">100%</output><input id="opacity" max="100" min="0" step="1" type="range" value="100"/><small>低不透明度可以查看重叠结构</small></label></div></div>
+<div class="kind-control" data-for="mesh" hidden="" id="mesh-tools"><div class="control-grid" id="mesh-controls">
+<label class="edit-field">选区表面鼓起 / 压入 <output id="mesh_displace-value">0.00</output><input id="mesh_displace" max="0.15" min="-0.15" step="0.005" type="range" value="0"/><small>正值沿顶点法线鼓起，负值压入；直接改变网格顶点位置。</small></label>
+<label class="edit-field kind-control" data-for="mesh" hidden="">网格面数保留 <output id="keep-value">100%</output><input id="keep" max="100" min="0" step="1" type="range" value="100"/><small>保持整体轮廓，减少三角面</small></label><label class="edit-field kind-control" data-for="mesh" hidden="">表面平滑 <output id="smooth-value">0 次</output><input id="smooth" max="10" min="0" step="1" type="range" value="0"/><small>Taubin 平滑，减少表面起伏</small></label></div><label class="edit-field kind-control mesh-mode-control" data-for="mesh" hidden="" id="mesh-mode-control">网格显示 <select id="mesh-mode"><option value="normal">实体法线</option><option value="overlay">实体 + 线框</option><option value="wireframe">线框</option><option value="color">顶点颜色</option></select></label></div>
+<div class="kind-control" data-for="radiance_field" hidden="" id="rf-tools"><div class="control-grid" id="rf-controls"><label class="edit-field kind-control" data-for="radiance_field" hidden="">RF 密度强度 <output id="density-value">1.00×</output><input id="density" max="100" min="0" step="1" type="range" value="86"/><small>调整空间密度与体渲染浓度</small></label></div>
+<label class="toggle-line"><input id="rf_section_enabled" type="checkbox"/><span>只保留一层空间</span><small>按当前轴与厚度保留辐射场叶节点</small></label>
+<div class="control-grid" hidden="" id="rf-section-settings">
+<label class="edit-field">薄层方向 <select id="rf_section_axis"><option value="x">沿 X 轴</option><option value="y">沿 Y 轴</option><option selected="" value="z">沿 Z 轴</option></select><small>选择薄层扫描的方向</small></label>
+<label class="edit-field">薄层中心 <output id="rf_section_center-value">0.00</output><input id="rf_section_center" max="0.6" min="-0.6" step="0.01" type="range" value="0"/><small>移动薄层，查看不同位置的生成内容</small></label>
+<label class="edit-field">薄层厚度 <output id="rf_section_width-value">1.10</output><input id="rf_section_width" max="1.2" min="0.02" step="0.01" type="range" value="1.1"/><small>边界精度受叶节点大小限制，导出只保留这一层</small></label>
+</div>
+<label class="view-mode-note">体渲染视图 <select id="rf-mode"><option value="color">颜色</option><option value="alpha">不透明度</option><option value="depth">深度</option></select><small>仅显示；不透明度越白越遮挡，深度颜色表示相机空间的加权平均距离</small></label></div>
+<p class="specialty-hint" id="specialty-hint"></p><div aria-live="polite" class="specialty-result" id="specialty-result">打开一个已完成资产后显示编辑反馈。</div>
+</section>
+
+<details class="edit-section" id="region-section" open=""><summary><b>选区</b> 局部范围与颜色 <span>为当前表示指定作用位置</span></summary><p class="selection-purpose" id="selection-purpose"></p><div class="selection-shortcuts"><button id="select-upper" type="button">选上半部</button><button id="select-lower" type="button">选下半部</button><button id="select-all" type="button">作用于整体</button></div>
+<div class="control-grid two-col">
+<label class="edit-field">高度下限 Z <output id="crop_min-value">-0.55</output><input id="crop_min" max="0.5" min="-0.55" step="0.01" type="range" value="-0.55"/></label>
+<label class="edit-field">高度上限 Z <output id="crop_max-value">0.55</output><input id="crop_max" max="0.55" min="-0.5" step="0.01" type="range" value="0.55"/></label>
+</div>
+<label class="toggle-line"><input id="region_enabled" type="checkbox"/><span>启用盒形选区</span><small>在当前物体坐标内圈出一个长方体区域</small></label>
+<div class="region-settings" hidden="" id="region-settings">
+<div class="region-toolbar"><label>区域操作 <select id="region_action"><option value="none">保留选区内容，应用专属参数</option><option value="keep">只保留选区</option><option value="remove">删除选区</option><option value="tint">改色选区</option></select></label><label class="toggle-line compact-toggle"><input checked="" id="show_region" type="checkbox"/><span>显示框线</span></label></div>
+<div class="control-grid three-col">
+<label class="edit-field">中心 X <output id="region_x-value">0.00</output><input id="region_x" max="0.6" min="-0.6" step="0.01" type="range" value="0"/></label>
+<label class="edit-field">中心 Y <output id="region_y-value">0.00</output><input id="region_y" max="0.6" min="-0.6" step="0.01" type="range" value="0"/></label>
+<label class="edit-field">中心 Z <output id="region_z-value">0.00</output><input id="region_z" max="0.6" min="-0.6" step="0.01" type="range" value="0"/></label>
+<label class="edit-field">宽度 X <output id="region_width-value">0.50</output><input id="region_width" max="1.2" min="0.02" step="0.01" type="range" value="0.5"/></label>
+<label class="edit-field">深度 Y <output id="region_depth-value">0.50</output><input id="region_depth" max="1.2" min="0.02" step="0.01" type="range" value="0.5"/></label>
+<label class="edit-field">高度 Z <output id="region_height-value">0.50</output><input id="region_height" max="1.2" min="0.02" step="0.01" type="range" value="0.5"/></label>
+</div><p class="selection-count" id="selection-count">选区中尚未包含资产元素</p>
+</div>
+<label class="edit-field tint-control local-color">局部改色 <output id="tint_strength-value">0%</output><span class="color-row"><input aria-label="选择修改颜色" id="tint" type="color" value="#e63b2e"/><input id="tint_strength" max="100" min="0" step="1" type="range" value="0"/></span><small>只改变盒形选区内的颜色系数</small></label><div class="control-grid"><label class="edit-field">选区边缘柔化 <output id="region_feather-value">25%</output><input id="region_feather" max="0.8" min="0" step="0.05" type="range" value="0.25"/><small>柔化透明度、高斯大小、密度和表面推拉的边缘；删除和改色按盒形范围执行。</small></label></div></details><details class="edit-section" id="common-transform"><summary><b>01</b> 整体变换 <span>旋转 / 缩放 / 平移</span></summary><div class="control-grid">
+<label class="edit-field">绕 Z 轴旋转 <output id="rotation-value">0°</output><input id="rotation" max="180" min="-180" type="range" value="0"/></label>
+<label class="edit-field">绕 X 轴旋转 <output id="rotation_x-value">0°</output><input id="rotation_x" max="180" min="-180" type="range" value="0"/></label>
+<label class="edit-field">绕 Y 轴旋转 <output id="rotation_y-value">0°</output><input id="rotation_y" max="180" min="-180" type="range" value="0"/></label>
+<label class="edit-field">均匀缩放 <output id="scale-value">1.00×</output><input id="scale" max="1.6" min="0.4" step="0.05" type="range" value="1"/></label>
+<label class="edit-field">左右平移 X <output id="translate_x-value">0.00</output><input id="translate_x" max="0.6" min="-0.6" step="0.01" type="range" value="0"/></label>
+<label class="edit-field">前后平移 Y <output id="translate_y-value">0.00</output><input id="translate_y" max="0.6" min="-0.6" step="0.01" type="range" value="0"/></label>
+<label class="edit-field">上下平移 Z <output id="translate_z-value">0.00</output><input id="translate_z" max="0.6" min="-0.6" step="0.01" type="range" value="0"/></label>
+</div><label class="edit-field">显示曝光 <output id="exposure-value">1.00</output><input id="exposure" max="2" min="0.25" step="0.05" type="range" value="1"/><small>仅影响当前预览，不写入模型</small></label></details>
+
+<div class="edit-presets"><b>快速上手</b><button id="preset-rotate" type="button">转 90°</button><button id="preset-small" type="button">缩小</button><button id="preset-crop" type="button">裁掉上半</button><button id="preset-kind" type="button">体验当前表示优势</button></div>
+<div class="edit-note" id="edit-note">各表示独立编辑，切换不会把修改同步到另外两种资产；恢复与撤销只影响当前表示。</div>
+<div aria-live="polite" class="edit-status" id="edit-status" role="status">等待资产</div>
+<p class="export-explanation" id="export-explanation"></p><div class="export-row"><button class="secondary" id="apply-edits">立即更新</button><button class="primary compact" id="export">导出当前 Gaussian ↓</button><a class="download-all disabled" href="#" id="download-all">全部资产 ZIP ↗</a></div>
+<details class="pbr-panel kind-control" data-for="mesh" id="pbr-panel" hidden><summary>游戏材质贴图 · UV + PBR</summary>
+<div class="pbr-controls"><label class="toggle-line"><input id="pbr-enabled" type="checkbox"/><span>导出标准 PBR 材质包</span><small>由 Mesh 顶点颜色烘焙基础颜色贴图</small></label>
+<label>贴图尺寸 <select id="pbr-size"><option value="512">512 · 快速</option><option value="1024" selected>1024 · 推荐</option><option value="2048">2048 · 高细节</option></select></label>
+<label>UV 面数上限 <select id="pbr-max-faces"><option value="50000">50,000 · 快速</option><option value="100000" selected>100,000 · 推荐</option><option value="200000">200,000 · 保留细节</option></select></label>
+<label>粗糙度 <output id="pbr-roughness-value">0.80</output><input id="pbr-roughness" type="range" min="0" max="1" step="0.01" value="0.8"/></label>
+<label>金属度 <output id="pbr-metallic-value">0.00</output><input id="pbr-metallic" type="range" min="0" max="1" step="0.01" value="0"/></label>
+<p class="tiny muted">导出 GLB + Base Color、切线空间 Normal、Metallic-Roughness 贴图的 ZIP。粗糙度和金属度按材质预设设置，系统不会从照片推断真实物理材质。</p></div></details>
+<label class="check texture-option" hidden="" id="texture-option"><input id="textured" type="checkbox"/><span>用 Gaussian 多视角外观烘焙 GLB</span><small>高质量纹理优化，耗时和显存占用较高</small></label>
+
+<div aria-live="polite" class="export-status" id="export-status"></div>
+</section>
+<section class="panel metrics-panel" hidden="" id="metrics-panel"><div class="panel-heading"><h2>本次生成记录</h2><a class="text-button" id="metrics-link" target="_blank">完整 JSON ↗</a></div><div class="metric-cards" id="metrics-cards"></div><div id="metrics-table"></div><p class="tiny muted">共享阶段只计一次。存储列为各自原生 NPZ，内容组成不同；渲染时间含传输与图片编码。</p></section>
+</div>
+</div>
+</section>
+<section class="page" id="experiments"><div class="page-heading"><div><div class="eyebrow">EXPERIMENTS / 02</div><h1>每次生成，都留下证据。</h1><p>统一参数、保存原生表示，用实际记录比较三维表示。</p></div><a class="secondary" href="/api/metrics.csv">下载实验 CSV ↓</a></div><section class="panel"><div class="panel-heading"><h2>任务与实验结果</h2><button class="text-button" id="refresh-experiments">刷新 ↻</button></div><div class="table-wrap" id="experiment-table"></div></section><section class="panel rating-panel"><h2>记录视觉评价</h2><p class="muted">先在工作空间打开一个已完成的资产。每项 1–5 分，分数越高表示效果越好。评分会单独保存，不会自动伪造人工结果。</p><form id="rating-form"><input class="number-input" id="observer" placeholder="观察者姓名或编号" required=""/><div class="rating-grid"><label>外观贴合<input max="5" min="1" name="appearance" type="number" value="3"/></label><label>形状完整<input max="5" min="1" name="completeness" type="number" value="3"/></label><label>细节可见<input max="5" min="1" name="detail" type="number" value="3"/></label><label>伪影少<input max="5" min="1" name="artifact_free" type="number" value="3"/></label></div><textarea id="rating-note" placeholder="观察到的优点、缺陷或失败情况"></textarea><button class="primary compact" type="submit">保存当前表示的评价</button><span id="rating-status"></span></form></section><section class="panel"><h2>小规模训练验证</h2><div id="training-summary">训练记录完成后将在这里展示。</div><img alt="训练 loss 曲线" class="loss-plot" onerror="this.hidden=true" src="/reports/loss.png"/></section></section>
+<section class="page" id="guide"><div class="page-heading"><div><div class="eyebrow">PROJECT / 03</div><h1>从图像，到可以使用的资产。</h1><p>复现 TRELLIS 方法，将不同三维表示接入同一个应用。</p></div></div><section class="panel prose"><h2>这个系统做了什么</h2><p>输入单张物体图像，通过图像条件、稀疏结构生成与 SLAT 生成，得到统一的结构化三维潜表示，再由三个解码器产生三种资产。生成模型使用微软官方预训练权重。</p><div class="method-flow"><span>物体图片</span>→<span>图像条件</span>→<span>稀疏结构</span>→<strong>共享 SLAT</strong>→<span>三个解码器</span></div><h2>怎样操作</h2><ol><li>上传图片并生成三种表示。</li><li>切换三张专属工作台卡片；每种表示各自保存编辑参数。</li><li>Gaussian：改高斯点大小、局部颜色、透明度或清理弱点；Mesh：框选后沿法线鼓起/压入、平滑或减面；Radiance Field：看 X/Y/Z 薄层、累积不透明度和相机深度，并调局部密度。</li><li>使用选上/下半部快速定位，开启原始/修改对比，必要时撤销、重做或恢复。</li><li>导出时，Gaussian 的点编辑进 PLY，Mesh 几何改动进 GLB，空间场操作进 RF ZIP。</li></ol><h2>三种表示有什么不同</h2><table><tr><th>表示</th><th>资产由什么组成</th><th>它擅长的编辑</th></tr><tr><td>Gaussian</td><td>有位置、方向、大小、颜色和透明度的点基元</td><td>外观微调、局部配色、点稀疏化与透明度分析；PLY</td></tr><tr><td>Mesh</td><td>真实顶点和三角面组成的表面</td><td>局部顶点推拉、边缘柔化、平滑和真实面数减少；GLB</td></tr><tr><td>Radiance Field</td><td>稀疏空间叶节点中的颜色和密度</td><td>空间切片、局部密度和颜色、累积不透明度及深度分析；RF ZIP</td></tr></table><h2>编辑边界</h2><p>局部编辑使用物体坐标的长方体选区，不是屏幕画笔。Mesh 推拉直接变形顶点，可能产生自交；Gaussian 点放大可能互相覆盖。Radiance Field 薄层来自单图预测的稀疏场，不是物体内部扫描；薄层精度受节点尺寸限制。RF 的不透明度和深度是分析视图，不写入资产。三种表示的改动彼此独立，不会自动同步。RF ZIP 使用本项目渲染器，不是通用网格文件。</p><h2>如何理解结果</h2><p>单张图像没有提供背面信息，生成的背面是模型补全。网页中的编辑作用于生成的资产，不会重新训练模型。Mesh 预览支持法线、线框和顶点色，简化时同时显示实际三角面数量；默认 GLB 使用解码器的顶点颜色，可额外选择 Gaussian 纹理烘焙。</p><p>Radiance Field 的旋转与缩放作为场景变换保存，系数与高度裁剪保存在 NPZ；它需要本项目的渲染器重载，不能直接当作通用网格打开。显示曝光不会烘焙到模型文件。</p><h2>实验边界</h2><p>自建数据集为程序化创作的 20 张合成物体图像，覆盖椅子、桌子、灯、车辆和机器人。它们用于验证新输入和完整系统，不代表真实照片上的全面评测。小规模训练仅验证官方训练流程，最终应用使用官方预训练权重。人工评分需要真实观察者提交。</p><p><a href="/reports/project-report.html" target="_blank">打开完整项目报告 ↗</a> · <a href="/api/metrics.csv">下载实验数据 ↗</a></p></section></section>
+<footer>TRELLIS Studio <span>基于 Microsoft TRELLIS · 课程复现与应用项目</span><span>一个潜表示，多种可能。</span></footer>
+</main>
+<div hidden="" id="toast" role="status"></div>
+<dialog id="mesh-dialog"><div class="panel-heading"><h2>Mesh · 旋转检查或开启表面笔刷</h2><div><button class="secondary compact" id="mesh-wireframe">切换线框</button> <button class="secondary compact" id="mesh-close">关闭 ×</button></div></div><div id="mesh-live"></div><div class="mesh-brush-tools kind-control" data-for="mesh" id="mesh-brush-tools" hidden><b>表面笔刷</b><button class="secondary compact" id="mesh-brush-toggle" type="button">打开笔刷窗口</button><label>笔刷半径 <output id="mesh-brush-radius-value">0.06</output><input id="mesh-brush-radius" type="range" min="0.01" max="0.2" step="0.005" value="0.06"/></label><button class="secondary compact" id="mesh-brush-undo" type="button">撤销笔触</button><button class="secondary compact" id="mesh-brush-clear" type="button">清空选择</button><button class="primary compact" id="mesh-brush-apply" type="button">将选择用于编辑</button><span id="mesh-brush-count">未选表面</span></div><p class="muted">拖动旋转 · 滚轮缩放 · 右键平移。该视图使用当前编辑参数生成的 GLB。</p></dialog>
+<script src="/static/app.js?v=20261204-implementation6" type="module"></script>
+</body></html>
